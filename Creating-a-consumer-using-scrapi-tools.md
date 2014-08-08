@@ -1,0 +1,1 @@
+This page will have detailed instructions on how to create your own consumer using scrapi-tools, along with some example consumer! 
