@@ -1,0 +1,1 @@
+This page will detail the current state of the SHARE schema, including definitions and types of each field, along with an example of a normalized consumer output. 
