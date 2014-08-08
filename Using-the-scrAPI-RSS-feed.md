@@ -1,0 +1,1 @@
+This page will give details on how to query the scrAPI RSS feed. 
