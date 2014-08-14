@@ -1,1 +1,1 @@
-| [SHARE at ARL](http://arl.org/share) | [SHARE Knowledgebase](https://sharewg.atlassian.net/wiki/display/ShareKB/Table+of+Contents) |
+[SHARE at ARL](http://arl.org/share) • [SHARE Knowledgebase](https://sharewg.atlassian.net/wiki/display/ShareKB/Table+of+Contents) • [SHARE on Twitter](https://twitter.com/share_research)
