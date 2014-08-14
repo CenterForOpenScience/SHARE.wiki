@@ -3,7 +3,7 @@ About SHARE
 
 SHARE (SHared Access Research Ecosystem) and the Center for Open Science (COS), a Charlottesville, Virginia–based nonprofit technology start-up, have agreed to form a partnership to build the SHARE Notification Service, which will provide notice that research is available to the public.
 
-SHARE is a collaborative initiative of the Association of Research Libraries (ARL), the Association of American Universities (AAU), and the Association of Public and Land-grant Universities (APLU), created to ensure the preservation of, access to, and reuse of research results. The Notification Service, to be built over the next 18 months, is SHARE’s first project.
+SHARE is a collaborative initiative of the Association of Research Libraries (ARL), the Association of American Universities (AAU), and the Association of Public and Land-grant Universities (APLU), created to facilitate the preservation of, access to, and reuse of research results. The Notification Service, to be built over the next 18 months, is SHARE’s first project.
 
 The Institute of Museum and Library Services (IMLS) and the Alfred P. Sloan Foundation have generously provided grant funding to develop the open source Notification Service, which will enable scholars, funders, university research offices, institutional and disciplinary repositories, and the public to identify when a publication, data set, or other research output is available.
 
