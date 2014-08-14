@@ -1,12 +1,10 @@
 ===========
-scrAPI tools
+Creating a consumer
 ===========
 
-Scrapi-tools provides a set of tools for interfacing with scrAPI. Currently,
-these tools are focused on creating consumers and ensuring that those consumers
-are compatible with the current iteration of scrAPI.
+Consumers for the SHARE project use a variety of different tools to consume information from various APIs and output that information in one normalized format, in part using [scrapi-tools](https://github.com/fabianvf/scrapi-tools).  For more information about scrapi-tools, see its [wiki page](https://github.com/CenterForOpenScience/SHARE/wiki/About-scrAPI-tools). 
 
-Typical usage looks like this:
+Here's what a typical consumer looks like: 
 
 consumer.py
 -----
