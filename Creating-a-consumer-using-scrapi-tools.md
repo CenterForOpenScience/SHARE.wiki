@@ -50,6 +50,9 @@ if __name__ == '__main__':
     lint(consume, normalize) 
 ```
 
+__scrapi-tools__  
+Before you can import the scrapi-tools objects, you'll need to install them first. You can do from the pip-installable scrapi-tools library so with pip, using `pip install git+http://github.com/fabianvf/scrapi-tools.git`.
+
 __consume()__  
 The consume function will take an optional argument of the number of days back you'd like your consumer to run. We built this in so that the consumer could be run with different frequencies going further back if need be. 
 
@@ -59,7 +62,7 @@ Your consume function should return a list of RawDocument objects, which consist
 __normalize()__  
 Your normalize function will be passed a raw document, along with a timestamp from when the file was actually consumed. 
 
-Your normalized function should return a NormalizedDocument, that should be passed a dictionary with fields that conform to [the scrAPI schema](https://github.com/CenterForOpenScience/SHARE/wiki/Current-SHARE-schema). 
+Your normalize function should return a NormalizedDocument, that should be passed a dictionary with fields that conform to [the scrAPI schema](https://github.com/CenterForOpenScience/SHARE/wiki/Current-SHARE-schema). 
 
 __lint()__  
 The lint function will check the output of your consume and normalize functions,
