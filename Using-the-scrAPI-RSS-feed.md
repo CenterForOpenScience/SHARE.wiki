@@ -1,1 +1,16 @@
-This page will give details on how to query the scrAPI RSS feed. 
+The scrAPI rss feed is a layer on top of the existing search api. It takes a query url parameter, and returns an rss feed with the results of that query. The query syntax is as follows:
+
+```
+/rss/?q=list;of;query;terms;separated;by;semicolons
+```
+You can also specify the field you would like to search, by adding the prefix of ```field:``` to the query, like so:
+
+```
+/rss/?q=source:list;tags:of
+```
+
+The fields are listed below:
+
+| Field | Description |
+| --- | --- |
+
