@@ -9,8 +9,5 @@ You can also specify the field you would like to search, by adding the prefix of
 /rss/?q=source:list;tags:of
 ```
 
-The fields are listed below:
-
-| Field | Description |
-| --- | --- |
+The choices of field are documented in the [metadata schema wiki page](https://github.com/CenterForOpenScience/SHARE/wiki/Current-SHARE-schema)
 
