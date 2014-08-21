@@ -2,7 +2,7 @@
 Creating a consumer
 ===========
 
-Consumers for the SHARE project use a variety of different tools to consume information from various APIs and output that information in one normalized format, in part using [scrapi-tools](https://github.com/fabianvf/scrapi-tools).  For more information about scrapi-tools, see its [wiki page](https://github.com/CenterForOpenScience/SHARE/wiki/About-scrAPI-tools). 
+Consumers for the SHARE project use a variety of different tools to consume information from various APIs and output that information in one normalized format, in part using [scrapi-tools](https://github.com/fabianvf/scrapi-tools).  For more information about scrapi-tools, see the [github repo](https://github.com/fabianvf/scrapi-tools). 
 
 Here's what a typical consumer looks like: 
 
