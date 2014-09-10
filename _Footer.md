@@ -1,1 +1,1 @@
-[SHARE at ARL](http://arl.org/share) • [SHARE Knowledgebase](https://sharewg.atlassian.net/wiki/display/ShareKB/Table+of+Contents) • [SHARE on Twitter](https://twitter.com/share_research)
+[![SHARE Logo](http://googledrive.com/host/0B4COtaN2UAXDemk0UmFSd1hPNEk/main-noborder-48x24.png)](http://arl.org) &nbsp; [SHARE at ARL](http://arl.org/share) • [SHARE Knowledgebase](https://sharewg.atlassian.net/wiki/display/ShareKB/Table+of+Contents) • [SHARE on Twitter](https://twitter.com/share_research)
