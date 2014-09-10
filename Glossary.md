@@ -9,4 +9,4 @@ Here is a place for a glossary of terms used throughout the SHARE project
 | content provider |  A new service to be added to scrAPI that (1) is on the SHARE priority list and has been vetted and met required SHARE criteria or (2) may be a priority for other reasons and has an API |
 | consumer in scrAPI | an application which accesses a service via API, consumes the content, and normalizes it for inclusion in the search engine in scrAPI. Note that this is distinct from "consumer"
 | consumer in SHARE | in the context of the SHARE Notification Service Architectural Overview - the subscriber to notifications. |
-| resource record | The metadata gathered by a consumer about any given resource |
+| resource record | The metadata gathered by a consumer about any given resource - also a NormalizedDocument returned by scrAPI |
