@@ -8,8 +8,6 @@
 
 [Issues](https://github.com/CenterForOpenScience/SHARE/issues) & [Using the Issue Tracker](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-Issue-Tracker)
 
-[Code](https://github.com/CenterForOpenScience/SHARE)
-
 [Metadata Schema](https://github.com/CenterForOpenScience/SHARE/wiki/Current-SHARE-schema)
 
 [Glossary](https://github.com/CenterForOpenScience/SHARE/wiki/Glossary)
