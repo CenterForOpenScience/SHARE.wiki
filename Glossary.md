@@ -8,5 +8,7 @@ Here is a place for a glossary of terms used throughout the SHARE project
 | schema | defined representations of document types, such as what information might be required for a submission to be considered an article, citation, or dataset, or what types of information should be searchable. | 
 | content provider |  A new service to be added to scrAPI that (1) is on the SHARE priority list and has been vetted and met required SHARE criteria or (2) may be a priority for other reasons and has an API |
 | consumer in scrAPI | an application which accesses a service via API, consumes the content, and normalizes it for inclusion in the search engine in scrAPI. Note that this is distinct from "consumer"
-| consumer in SHARE | in the context of the SHARE Notification Service Architectural Overview - the subscriber to notifications. |
-| resource record | The metadata gathered by a consumer about any given resource - also a NormalizedDocument returned by scrAPI |
+| user | Consumer in the in the context of the SHARE Notification Service Architectural Overview - the subscriber to notifications. |
+| resource | The metadata gathered by a consumer about any given resource - also a NormalizedDocument returned by scrAPI |
+| report | a single metadata that was output by a consumer |
+| record | The metadata gathered by a consumer about any given resourceMockup | 
