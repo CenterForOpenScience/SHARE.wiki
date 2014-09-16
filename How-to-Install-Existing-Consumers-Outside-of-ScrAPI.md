@@ -11,3 +11,6 @@ Consumers written for the SHARE project will ultimately be run through scrAPI - 
   `python consumer.py`
 
   
+That's it! Feel free to change consumer.py to better suit your needs. 
+
+  
