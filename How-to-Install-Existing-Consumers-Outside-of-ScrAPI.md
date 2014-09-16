@@ -1,6 +1,6 @@
 Consumers written for the SHARE project will ultimately be run through scrAPI - or SHARE core. However, if you'd like to install one on your own machine see how it works and make it better, follow these steps! 
 
-1. Fork the consumer you'd like to install on github and clone it to your local machine
+1. Fork the consumer you'd like to install on github, clone it to your local machine, and go into that directory.
   - See the [github help page on forking](https://help.github.com/articles/fork-a-repo) for detailed instructions.
   
 2. Using a new [virtual enviornment](http://virtualenv.readthedocs.org/en/latest/virtualenv.html), install the requirements for your consumer using  
