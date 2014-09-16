@@ -4,9 +4,11 @@ Consumers written for the SHARE project will ultimately be run through scrAPI - 
   - See the [github help page on forking](https://help.github.com/articles/fork-a-repo) for detailed instructions.
 
   
-2. Using a new [virtual enviornment](http://virtualenv.readthedocs.org/en/latest/virtualenv.html), install the requirements using  `pip install -r requirements.txt`
+2. Using a new [virtual enviornment](http://virtualenv.readthedocs.org/en/latest/virtualenv.html), install the requirements using  
+  `pip install -r requirements.txt`
 
 
-3. Run the main consumer using `python consumer.py`
+3. Run the main consumer using
+  `python consumer.py`
 
   
