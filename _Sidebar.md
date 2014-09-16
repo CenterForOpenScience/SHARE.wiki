@@ -4,6 +4,8 @@
 
 [Creating a Consumer](https://github.com/CenterForOpenScience/SHARE/wiki/Creating-a-consumer-using-scrapi-tools)
 
+[Installing a Consumer Outside of ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/How-to-Install-Existing-Consumers-Outside-of-ScrAPI)
+
 [Using the Feed](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-scrAPI-RSS-feed)
 
 [Issues](https://github.com/CenterForOpenScience/SHARE/issues) & [Using the Issue Tracker](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-Issue-Tracker)
