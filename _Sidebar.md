@@ -1,4 +1,4 @@
-[![SHARE Logo](http://googledrive.com/host/0B4COtaN2UAXDb2R3Wk5yZjZfNTA/Main/PNGs/Main-Logo-160x160.png)](http://arl.org/share)
+[![SHARE Logo](http://i.imgur.com/UDbZ4lx.png)](http://arl.org/share)
 
 [Wiki Home](https://github.com/CenterForOpenScience/SHARE/wiki)
 
