@@ -12,7 +12,7 @@ will be updated as the SHARE service matures.
 * **description** - an abstract or general description of the resource
 * **tags** - a list of tags or keywords identified in the resource itself
 * **source** - a string identifying where the resource came from
-* **timestamp** - string indicating when the resource was accessed by scrAPI using the format YYYY-MM-DD h:m:s
+* **timestamp** - string indicating when the resource was accessed by scrAPI using the format YYYY-MM-DD h : m : s
 * **date_created** - string indicating when the resource was first created or published using the format YYYY-MM-DD
 * **title**- string representing title of the resource
 
