@@ -134,7 +134,7 @@ Along with your consumer, you should also include a json configuration file. For
     "longName": "CrossRef",
     "shortName": "crossref",
     "url": "https://github.com/erinspace/CrossRef.git",
-    "fileFormat": ".xml"
+    "fileFormat": "xml"
 }
 ```
 
