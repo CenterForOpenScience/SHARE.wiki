@@ -23,10 +23,10 @@ Example from PLoS:
     "contributors": [
         {
             "prefix": "Mr",
-            "given": Dustin,
-            "middle": G,
-            "family": Runnels,
-            "suffix": II,
+            "given": "Dustin",
+            "middle": "G",
+            "family": "Runnels",
+            "suffix": "II",
             "email": "dustin.runnels@email.uni.edu",
             "ORCID": "add-ORCID-here"
             }
