@@ -2,7 +2,7 @@
 Creating a consumer
 ===========
 
-Consumers for the SHARE project use a variety of different tools to consume information from various APIs and output that information in one normalized format, in part using [scrapi-tools](https://github.com/fabianvf/scrapi-tools).  For more information about scrapi-tools, see the [github repo](https://github.com/fabianvf/scrapi-tools). 
+Consumers for the SHARE project use a variety of different tools to consume information from various APIs and output that information in one normalized format, in part using tools provided within [scrapi](https://github.com/chrisseto/scrapi).  For more information about scrapi, see the [github repo](https://github.com/chrisseto/scrapi). 
 
 Here's what a typical consumer looks like: 
 
@@ -143,8 +143,10 @@ requirements.txt
 You should also include a requirements.txt file, containing the python libraries needed to run your consumer. It should also include an entry for installing the scrapi tools from the git repo! You can make your requirements.txt file from within a virtual environment for your consumer with `pip freeze > requirements.txt`.  Remove the entry for scrapi, as you'll add that in the next section. 
 
 ```txt
-lxml==3.3.5
-requests==2.3.0
+lxml==3.4.0
+requests==2.4.1
+nameparser==0.3.3
+python-dateutil==2.2
 ```
 
 dev-requirements.txt
