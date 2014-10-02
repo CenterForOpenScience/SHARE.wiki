@@ -6,6 +6,8 @@ Consumers written for the SHARE project will ultimately be run through scrAPI - 
 2. Using a new [virtual enviornment](http://virtualenv.readthedocs.org/en/latest/virtualenv.html), install the requirements for your consumer using  
   `pip install -r requirements.txt`
 
+If you'll be doing development and would like to use the scrAPI linter, run: 
+  `pip install -r dev-requirements.txt`
 
 3. Run the main consumer using
   `python consumer.py`
