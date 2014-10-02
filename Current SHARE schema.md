@@ -15,7 +15,7 @@ will be updated as the SHARE service matures.
 * **dateCreated** - string indicating when the resource was first created or published using the format YYYY-MM-DD in iso format
 * **dateUpdated** - string indicating when the resource was last updated in the home repository using the format YYYY-MM-DD in iso format
 
-Example from PLoS:
+Example:
 
 ```json
 {
