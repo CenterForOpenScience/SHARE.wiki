@@ -5,13 +5,13 @@ Here is the current state of our schema for resources consumed for SHARE - this 
 
 * **title**- string representing title of the resource
 * **contributors** - a list of dictionaries containing prefix, given, middle, family, suffix, and ORCID of contributors.
-* **id** - a dictionary of unique IDs given to the resource based on the particular publication we’re accessing. Should include an entry for a URL that links right to the original resource, a DOI, and a service-specific ID 
+* **id** - a dictionary of unique IDs given to the resource based on the particular publication we’re accessing. Should include an entry for a URL that links to the original resource, a DOI, and a service-specific ID 
 * **properties** - a dictionary containing elements of the resource itself, sometimes within lists.  Can include grant information, figures, or any other study data made readily available by the source API. Not all resources will have this information. 
 * **description** - an abstract or general description of the resource
 * **tags** - a list of tags or keywords identified in the resource itself, normalized to be all lower case
 * **source** - a string identifying where the resource came from
-* **dateCreated** - string indicating when the resource was first created or published using the format YYYY-MM-DD in ISO 8601 format
-* **dateUpdated** - string indicating when the resource was last updated in the home repository using the format YYYY-MM-DD in ISO 8601 format
+* **dateCreated** - string indicating when the resource was first created or published, in ISO 8601 format
+* **dateUpdated** - string indicating when the resource was last updated in the home repository, in ISO 8601 format
 
 Example:
 
