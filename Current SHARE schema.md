@@ -6,7 +6,7 @@ Here is the current state of our schema for resources consumed for SHARE - this 
 * **title**- string representing title of the resource
 * **contributors** - a list of dictionaries containing prefix, given, middle, family, suffix, and ORCID of contributors.
 * **id** - a dictionary of unique IDs given to the resource based on the particular publication we’re accessing. Should include an entry for a URL that links to the original resource, a DOI, and a service-specific ID 
-* **properties** - a dictionary containing elements of the resource itself, sometimes within lists.  Can include grant information, figures, or any other study data made readily available by the source API. Not all resources will have this information. 
+* **properties** - a dictionary containing other metadata elements provided by the source API.  Can include grant information, figures, publisher information, etc. Not all resources will have this information. 
 * **description** - an abstract or general description of the resource
 * **tags** - a list of tags or keywords identified in the resource itself, normalized to be all lower case
 * **source** - a string identifying where the resource came from
