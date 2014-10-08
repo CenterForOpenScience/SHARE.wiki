@@ -222,5 +222,4 @@ Here, you'll include development requirements for your scraper, including scrapi
 
 ```txt
 git+http://github.com/chrisseto/scrapi.git
-unittest
 -r requirements.txt
