@@ -94,9 +94,6 @@ def get_properties(doc):
             'license': copy_to_unicode(license),
         },
         'identifiers': identifiers, # can be a list, unicode
-        'publisherInfo': {
-        'publisher': copy_to_unicode(publisher),
-        },
         'published-in': {
             'journal-ids': journal_ids,  # list, unicode
             'journal-title': copy_to_unicode(journal_title),
