@@ -2,9 +2,9 @@
 
 [Wiki Home](https://github.com/CenterForOpenScience/SHARE/wiki)
 
-[Creating a Consumer](https://github.com/CenterForOpenScience/SHARE/wiki/Creating-a-consumer-using-scrapi-tools)
+[Creating a Harvester](https://github.com/CenterForOpenScience/SHARE/wiki/Creating-a-consumer-using-scrapi-tools)
 
-[Installing a Consumer Outside of ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/How-to-Install-Existing-Consumers-Outside-of-ScrAPI)
+[Installing a Harvester Outside of ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/How-to-Install-Existing-Consumers-Outside-of-ScrAPI)
 
 [Using the Feed](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-scrAPI-RSS-feed)
 
