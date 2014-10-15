@@ -1,6 +1,3 @@
-Using the issue tracker
------
-
 Please include one of these tags at the beginning of your issue title.
 
 [core]:  An issue regarding SHARE core, also known as scrAPI.
