@@ -1,3 +1,13 @@
+Welcome! You have found the technical home of SHARE Notification Service development. Please remember that we are in the very early stages of development, not even out of the prototype phase yet, so much of what is documented here will likely change in significant ways before we go into beta and full production. We would love to hear your ideas, just leave them as [issues here on GitHub](https://github.com/CenterForOpenScience/SHARE/issues).
+
+The current SHARE Notification Service demo is (usually) available at [http://share-dev.osf.io](http://share-dev.osf.io). It includes:
+
+* [demonstration search interface](https://share-dev.osf.io/search/) (just to explore the data, the NS is not really about search)
+* [demonstration RSS feed](https://share-dev.osf.io/api/v1/app/6qajn/rss/) (see [Using the RSS Feed](https://github.com/CenterForOpenScience/SHARE/wiki/Home/using-the-rss-feed))
+* and some XML lists that are a start at self-documentation ([capabilities](https://share-dev.osf.io/api/v1/app/6qajn/resync/capabilitylist/), [resources](https://share-dev.osf.io/api/v1/app/6qajn/resync/resourcelist/), and [changes](https://share-dev.osf.io/api/v1/app/6qajn/resync/changelist/))
+
+Remember that this is all running in development mode, so it may go up and down and experience changes in the underlying data without warning.
+
 About SHARE
 -----
 
