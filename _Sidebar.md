@@ -2,15 +2,15 @@
 
 [Wiki Home](https://github.com/CenterForOpenScience/SHARE/wiki)
 
-[Creating a Harvester](https://github.com/CenterForOpenScience/SHARE/wiki/Creating-a-consumer-using-scrapi-tools)
+[Creating a Harvester](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-creation)
 
-[Installing a Harvester Outside of ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/How-to-Install-Existing-Consumers-Outside-of-ScrAPI)
+[Installing a Harvester Outside of ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-installation)
 
-[Using the Feed](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-scrAPI-RSS-feed)
+[Using the Feed](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-RSS-feed)
 
 [Issues](https://github.com/CenterForOpenScience/SHARE/issues) & [Using the Issue Tracker](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-Issue-Tracker)
 
-[Metadata Schema](https://github.com/CenterForOpenScience/SHARE/wiki/Current-SHARE-schema)
+[Metadata Schema](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema)
 
 [Glossary](https://github.com/CenterForOpenScience/SHARE/wiki/Glossary)
 
