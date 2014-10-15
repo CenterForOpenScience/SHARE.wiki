@@ -167,7 +167,7 @@ Each harvester will have smaller helper functions that grab different parts of t
 __normalize()__  
 Your normalize function will be passed a raw document, along with a timestamp from when the file was actually consumed. 
 
-Your normalize function should return a NormalizedDocument, that should be passed a dictionary with fields that conform to [the scrAPI schema](https://github.com/CenterForOpenScience/SHARE/wiki/Current-SHARE-schema). 
+Your normalize function should return a NormalizedDocument, that should be passed a dictionary with fields that conform to [the scrAPI schema](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema). 
 
 Use the smaller helper functions to populate the dictionary that will become the normalized document. 
 
