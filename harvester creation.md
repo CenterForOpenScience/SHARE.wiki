@@ -1,5 +1,4 @@
-===========
-Creating a harvester
+Creating a harvester using scrAPI tools
 ===========
 
 Harvesters for the SHARE project use a variety of different tools to consume information from various APIs and output that information in one normalized format, in part using tools provided within [scrapi](https://github.com/chrisseto/scrapi).  For more information about scrapi, see the [GitHub repo](https://github.com/chrisseto/scrapi). 
