@@ -1,3 +1,6 @@
+How to Install Existing Harvesters Outside of ScrAPI
+====
+
 Harvesters written for the SHARE project will ultimately be run through scrAPI - or SHARE core. However, if you'd like to install one on your own machine see how it works and make it better, follow these steps! 
 
 1. Fork the harvester you'd like to install on GitHub, clone it to your local machine, and go into that directory.
