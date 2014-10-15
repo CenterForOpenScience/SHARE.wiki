@@ -8,6 +8,13 @@ The current SHARE Notification Service demo is (usually) available at [http://sh
 
 Remember that this is all running in development mode, so it may go up and down and experience changes in the underlying data without warning.
 
+Other resources that may be of interest include:
+
+* [SHARE Notification Service Architectural Overview](http://www.arl.org/storage/documents/publications/SHARE-notification-service-architectural-overview-14apr2014.pdf)
+* [SHARE Knowledge Base](https://sharewg.atlassian.net/wiki/display/ShareKB/Table+of+Contents)
+* [SHARE website at ARL](http://arl.org/share)
+* [Wiki for the Working Groups](https://sharewg.atlassian.net/wiki/display/SWG/SHARE+Working+Groups) (requires login)
+
 About SHARE
 -----
 
