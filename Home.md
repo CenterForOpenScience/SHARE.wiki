@@ -10,7 +10,7 @@ Remember that this is all running in development mode, so it may go up and down 
 
 Other resources that may be of interest include:
 
-* [SHARE Notification Service Architectural Overview](http://www.arl.org/storage/documents/publications/SHARE-notification-service-architectural-overview-14apr2014.pdf)
+* [SHARE Notification Service Project Plan](http://www.arl.org/storage/documents/publications/share-notification-system-project-plan.pdf) and [Architectural Overview](http://www.arl.org/storage/documents/publications/SHARE-notification-service-architectural-overview-14apr2014.pdf)
 * [SHARE Use Cases (DRAFT)](https://docs.google.com/document/d/1gqVDZsD4wpGpBAYNf428YB0XQ6QBlGt32B_2IiQqkiA/edit?usp=sharing)
 * [SHARE Knowledge Base](https://sharewg.atlassian.net/wiki/display/ShareKB/Table+of+Contents)
 * [SHARE website at ARL](http://arl.org/share)
