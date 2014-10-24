@@ -8,7 +8,7 @@ The current SHARE Notification Service demo is (usually) available at [http://sh
   * [capability list](https://share-dev.osf.io/api/v1/app/6qajn/resync/capabilitylist/)
   * [resource list](https://share-dev.osf.io/api/v1/app/6qajn/resync/resourcelist/)
   * [change list](https://share-dev.osf.io/api/v1/app/6qajn/resync/changelist/)
-
+* PubSubHubbub subsciption using the RSS link, through [Google's PubSubHubbub Hub](https://pubsubhubbub.appspot.com/topic-details?hub.url=https%3A%2F%2Fshare-dev.osf.io%2Fapi%2Fv1%2Fapp%2F6qajn%2Frss%2F)
 Remember that this is all running in development mode, so it may go up and down and experience changes in the underlying data without warning.
 
 Other resources that may be of interest include:
