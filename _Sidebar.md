@@ -2,6 +2,8 @@
 
 [Wiki Home](https://github.com/CenterForOpenScience/SHARE/wiki)
 
+[Technical Overview](https://github.com/CenterForOpenScience/SHARE/wiki/Technical-Overview)
+
 [Creating a Harvester](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-creation)
 
 [Installing a Harvester Outside of ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-installation)
