@@ -48,13 +48,13 @@ Example:
     "source": "plos", 
     "dateCreated": "2014-05-30T17:05:48+00:00",
     "dateUpdated": "2014-05-30T17:05:48+00:00",
-    timestamps: {
+    "timestamps": {
         "consumeFinished": "2014-08-11T23:59:44.056946",
         "consumeStarted": "2014-08-11T23:59:11.486049",
         "consumeTaskCreated": "2014-08-11T23:59:00.067421",
         "normalizeFinished": "2014-08-12T00:00:41.467586",
         "normalizeStarted": "2014-08-12T00:00:41.466047",
         "normalizeTaskCreated": "2014-08-12T00:00:18.118839"
-    },
+    }
 }
 ```
