@@ -12,6 +12,7 @@ Here is the current state of our schema for resources consumed for SHARE - this 
 * **source** - a string identifying where the resource came from
 * **dateCreated** - string indicating when the resource was first created or published, in ISO 8601 format
 * **dateUpdated** - string indicating when the resource was last updated in the home repository, in ISO 8601 format
+* **timestamps** - These ISO formatted timestamps are added by scrAPI after the document has been processed - so no need to actually include them in your input schema!
 
 Example:
 
