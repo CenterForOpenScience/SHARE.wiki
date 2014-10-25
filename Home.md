@@ -16,6 +16,7 @@ Remember that this is all running in development mode, so it may go up and down 
 
 Other resources that may be of interest include:
 
+* Code for harvester normalization - [scrAPI](https://github.com/fabianvf/scrapi)
 * [SHARE Notification Service Project Plan](http://www.arl.org/storage/documents/publications/share-notification-system-project-plan.pdf) and [Architectural Overview](http://www.arl.org/storage/documents/publications/SHARE-notification-service-architectural-overview-14apr2014.pdf)
 * [SHARE Notification Service Provider Checklist](https://docs.google.com/document/d/1zf5JMMnVmi5vJpcI6QS0mu9RJXAV5zCdpx1PDF7NMow/edit?usp=sharing)
 * [SHARE Use Cases (DRAFT)](https://docs.google.com/document/d/1gqVDZsD4wpGpBAYNf428YB0XQ6QBlGt32B_2IiQqkiA/edit?usp=sharing)
