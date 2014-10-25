@@ -27,9 +27,8 @@ Example:
             "suffix": "II",
             "email": "dustin.runnels@email.uni.edu",
             "ORCID": "add-ORCID-here"
-            }
-        }, 
-    ], 
+        }
+    ],
     "id": {
         "url": "http://www.plosone.org/article", 
         "doi": "10.1371/doi", 
@@ -37,25 +36,25 @@ Example:
     },
     "properties": { 
         "figures": ["http://www.plosone.org/article/image.png"], 
-        }, 
+    }, 
     "description": "This study seeks to understand how humans impact
         the dietary patterns of eight free-ranging vervet monkey 
         (Chlorocebus pygerythrus) groups in South Africa using stable
-        isotope analysis."
+        isotope analysis.",
     "tags": [
         "behavior",
         "genetics"
     ],
     "source": "plos", 
     "dateCreated": "2014-05-30T17:05:48+00:00",
-    "dateUpdated": "2014-05-30T17:05:48+00:00"
+    "dateUpdated": "2014-05-30T17:05:48+00:00",
+    timestamps: {
+        "consumeFinished": "2014-08-11T23:59:44.056946",
+        "consumeStarted": "2014-08-11T23:59:11.486049",
+        "consumeTaskCreated": "2014-08-11T23:59:00.067421",
+        "normalizeFinished": "2014-08-12T00:00:41.467586",
+        "normalizeStarted": "2014-08-12T00:00:41.466047",
+        "normalizeTaskCreated": "2014-08-12T00:00:18.118839"
+    },
 }
-timestamps: {
-    "consumeFinished": "2014-08-11T23:59:44.056946",
-    "consumeStarted": "2014-08-11T23:59:11.486049",
-    "consumeTaskCreated": "2014-08-11T23:59:00.067421",
-    "normalizeFinished": "2014-08-12T00:00:41.467586",
-    "normalizeStarted": "2014-08-12T00:00:41.466047",
-    "normalizeTaskCreated": "2014-08-12T00:00:18.118839"
-},
 ```
