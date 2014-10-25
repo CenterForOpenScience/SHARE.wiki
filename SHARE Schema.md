@@ -38,7 +38,9 @@ Example:
     "properties": { 
         "figures": ["http://www.plosone.org/article/image.png"], 
         }, 
-    "description": "This study seeks to understand how humans impact the dietary patterns of eight free-ranging vervet monkey (Chlorocebus pygerythrus) groups in South Africa using stable isotope analysis.", 
+    "description": "This study seeks to understand how humans impact the dietary 
+        patterns of eight free-ranging vervet monkey (Chlorocebus pygerythrus) groups
+        in South Africa using stable isotope analysis."
     "tags": [
         "behavior",
         "genetics"
