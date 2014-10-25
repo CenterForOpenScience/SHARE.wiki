@@ -17,7 +17,7 @@ Example:
 
 ```json
 {
-    "title": "PLOS ONE: Using Stable Carbon and Nitrogen Isotope Compositions",
+    "title": "PLOS ONE: Using Ring Stable Carbon in Gold Isotopes",
     "contributors": [
         {
             "prefix": "Mr",
@@ -31,12 +31,12 @@ Example:
         }, 
     ], 
     "id": {
-        "url": "http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0100758", 
-        "doi": "10.1371/journal.pone.0100758", 
-        "serviceID": "10.1371/journal.pone.0100758"
+        "url": "http://www.plosone.org/article", 
+        "doi": "10.1371/doi", 
+        "serviceID": "10.1371/doi"
     },
     "properties": { 
-        "figures": ["http://www.plosone.org/article/fetchObject.action?uri=info:doi/10.1371/journal.pone.0100758.g001&representation=PNG_M"], 
+        "figures": ["http://www.plosone.org/article/image.png"], 
         }, 
     "description": "This study seeks to understand how humans impact the dietary patterns of eight free-ranging vervet monkey (Chlorocebus pygerythrus) groups in South Africa using stable isotope analysis.", 
     "tags": [
