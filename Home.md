@@ -5,6 +5,7 @@ The current SHARE Notification Service demo is (usually) available at [http://sh
 * [Presentation on the Basics of the SHARE Notification Service](https://docs.google.com/presentation/d/1VhapT-OnLo8vGqMrI8Aov3oyAD6FlWoRlXjerM3pwb0/edit?usp=sharing)
 * [demonstration search interface](https://share-dev.osf.io/search/) (just to explore the data, the NS is not really about search)
 * [demonstration RSS feed](https://share-dev.osf.io/api/v1/app/6qajn/rss/) (see [Using the RSS Feed](https://github.com/CenterForOpenScience/SHARE/wiki/Home/Using-the-RSS-feed))
+* [Atom Feed](https://share-dev.osf.io/api/v1/app/6qajn/atom/)
 * ResourceSync access points to the data - Read more about the [ResourceSync Specification](http://www.openarchives.org/rs/1.0/resourcesync) 
   * [capability list](https://share-dev.osf.io/api/v1/app/6qajn/resync/capabilitylist/)
   * [resource list](https://share-dev.osf.io/api/v1/app/6qajn/resync/resourcelist/)
