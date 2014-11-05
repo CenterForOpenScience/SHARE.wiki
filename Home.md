@@ -5,9 +5,9 @@ The current SHARE Notification Service demo is (usually) available at [http://sh
 - [Presentation on the Basics of the SHARE Notification Service](https://docs.google.com/presentation/d/1VhapT-OnLo8vGqMrI8Aov3oyAD6FlWoRlXjerM3pwb0/edit?usp=sharing)
 - [Demonstration search interface](https://share-dev.osf.io/search/) (just to explore the data, the NS is not really about search)
 - [Consuming Notifications](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-Notifications) with
--- [RSS and Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS)
--- [PubSubHubbub](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-PubSubHubbub)
--- [ResourceSync](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-ResourceSync) 
+    - [RSS and Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS)
+    - [PubSubHubbub](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-PubSubHubbub)
+    - [ResourceSync](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-ResourceSync) 
 
 Remember that this is all running in development mode, so it may go up and down and experience changes in the underlying data without warning.
 
