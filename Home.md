@@ -3,16 +3,11 @@ Welcome! You have found the technical home of SHARE Notification Service develop
 The current SHARE Notification Service demo is (usually) available at [http://share-dev.osf.io](http://share-dev.osf.io). It includes:
 
 * [Presentation on the Basics of the SHARE Notification Service](https://docs.google.com/presentation/d/1VhapT-OnLo8vGqMrI8Aov3oyAD6FlWoRlXjerM3pwb0/edit?usp=sharing)
-* [demonstration search interface](https://share-dev.osf.io/search/) (just to explore the data, the NS is not really about search)
-* [demonstration RSS feed](https://share-dev.osf.io/api/v1/app/6qajn/rss/) (see [Using the RSS Feed](https://github.com/CenterForOpenScience/SHARE/wiki/Home/Using-the-RSS-feed))
-* [Atom Feed](https://share-dev.osf.io/api/v1/app/6qajn/atom/)
-* ResourceSync access points to the data - Read more about the [ResourceSync Specification](http://www.openarchives.org/rs/1.0/resourcesync) 
-  * [capability list](https://share-dev.osf.io/api/v1/app/6qajn/resync/capabilitylist/)
-  * [resource list](https://share-dev.osf.io/api/v1/app/6qajn/resync/resourcelist/)
-  * [change list](https://share-dev.osf.io/api/v1/app/6qajn/resync/changelist/)
-* [PubSubHubbub subscription](https://pubsubhubbub.appspot.com/subscribe) using the [RSS link](https://share-dev.osf.io/api/v1/app/6qajn/rss/), through [Google's PubSubHubbub Hub](https://pubsubhubbub.appspot.com)
-  * Check out the [last published item](https://pubsubhubbub.appspot.com/topic-details?hub.url=https%3A%2F%2Fshare-dev.osf.io%2Fapi%2Fv1%2Fapp%2F6qajn%2Frss%2F)
-  * Read more about [PubSubHubbub!](https://pubsubhubbub.googlecode.com/git/pubsubhubbub-core-0.4.html) 
+* [Demonstration search interface](https://share-dev.osf.io/search/) (just to explore the data, the NS is not really about search)
+* [Consuming Notifications](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-Notifications) with
+** [RSS and Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS)
+** [PubSubHubbub](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-PubSubHubbub)
+** [ResourceSync](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-ResourceSync) 
 
 Remember that this is all running in development mode, so it may go up and down and experience changes in the underlying data without warning.
 
