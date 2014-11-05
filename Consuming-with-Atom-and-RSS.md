@@ -3,11 +3,11 @@
 Using the SHARE RSS feed 
 ====
 
-The SHARE RSS feed can be found at:
+The [SHARE RSS feed](https://share-dev.osf.io/api/v1/app/6qajn/rss/) can be found at:
 
     https://share-dev.osf.io/api/v1/app/6qajn/rss/
 
-The [SHARE RSS feed](https://share-dev.osf.io/api/v1/app/6qajn/rss/) is a layer on top of the existing scrAPI search API developed for SHARE. It takes a query URL parameter, and returns an RSS feed with the results of that query. The query syntax is as follows:
+The feed is a layer on top of the existing scrAPI search API developed for SHARE. It takes a query URL parameter, and returns an RSS feed with the results of that query. The query syntax is as follows:
 
     /rss/?q=query_term
 
@@ -20,7 +20,7 @@ The fields themselves are documented on our [metadata schema page](https://githu
 Using the SHARE Atom feed 
 ====
 
-The Atom feed is nearly identical to the RSS feed. It is available at:
+The [SHARE Atom feed ](https://share-dev.osf.io/api/v1/app/6qajn/atom/) is nearly identical to the RSS feed. It is available at:
 
     https://share-dev.osf.io/api/v1/app/6qajn/atom/
 
