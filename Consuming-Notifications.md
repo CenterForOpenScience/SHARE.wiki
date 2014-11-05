@@ -1,6 +1,6 @@
 If you want to use the data flowing out of the SHARE Notification Service we consider you a "consumer" of the service. We provide a number of ways to consume notifications:
 
-- **[RSS](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-RSS-feed)** provides a quick and easy way to see what is up with the feed.
+- **[RSS and Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-RSS-feed)** provide a quick and easy ways to see what is up with the feed.
 - **PubSubHubbub** provides a more robust subscription to data from the service, but is a bit more complicated to set up than RSS.
 - **ResourceSync** takes advantage of an emerging archives standard to provide access to notifications. It actually uses PubSubHubbub under the covers.
 - **OSF Search** allows you to search the archive of research release event reports using the Open Science Framework's search capacity.
