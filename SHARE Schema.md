@@ -4,7 +4,7 @@ Current Metadata Schema
 Here is the current state of our schema for resources consumed for SHARE - this schema will be updated as the SHARE service matures. (Note: "String," below, refers to a unicode object.)
 
 * **title**- string representing title of the resource
-* **contributors** - a list of dictionaries containing prefix, given, middle, family, suffix, and ORCID of contributors.
+* **contributors** - a list of dictionaries containing prefix, given, middle, family, suffix, email, and ORCID of contributors.
 * **id** - a dictionary of unique IDs given to the resource based on the particular publication we’re accessing. Should include an entry for a URL that links to the original resource, a DOI, and a service-specific ID 
 * **properties** - a dictionary containing other metadata elements provided by the source API.  Can include grant information, figures, publisher information, etc. Not all resources will have this information. 
 * **description** - an abstract or general description of the resource
