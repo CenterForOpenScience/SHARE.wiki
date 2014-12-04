@@ -8,6 +8,7 @@ The current SHARE Notification Service demo is (usually) available at [http://sh
     - [RSS and Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS)
     - [PubSubHubbub](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-PubSubHubbub)
     - [ResourceSync](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-ResourceSync) 
+- [Access to the raw JSON data](https://share-dev.osf.io/api/v1/app/6qajn/)
 
 Remember that this is all running in development mode, so it may go up and down and experience changes in the underlying data without warning.
 
