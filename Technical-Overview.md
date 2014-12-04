@@ -12,7 +12,7 @@ The SHARE Notification Service has two main hubs: scrAPI, and the OSF.
 
 ScrAPI is the "brains" of the SHARE Notification service - it coordinates all of the harvesters, makes sure that each task is run when it is scheduled to run, and stores all of the raw metadata for later use. 
 
-All of the code for scrAPI is located the [scrAPI github repository](https://github.com/fabianvf/scrapi). 
+All of the code for scrAPI is located in the [scrAPI github repository](https://github.com/fabianvf/scrapi). 
 
 Once scrAPI gathers all of the metadata from each source, it then sends it to the OSF for further processing, and ultimate notification distribution. 
 
