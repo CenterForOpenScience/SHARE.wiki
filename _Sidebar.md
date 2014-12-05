@@ -16,4 +16,6 @@
 
 [Glossary](https://github.com/CenterForOpenScience/SHARE/wiki/Glossary)
 
+[Provider Names](https://github.com/CenterForOpenScience/SHARE/wiki/Provider-Names)
+
 SHARE is a project of the [ARL](http://arl.org), [AAU](http://www.aau.edu), and [APLU](http://www.aplu.org). Development of the SHARE Notification Service is supported by generous funding from The Institute of Museum and Library Services (IMLS) and the Alfred P. Sloan Foundation and being carried out by the Center for Open Science.
