@@ -17,6 +17,18 @@ You can also specify the field you would like to search, by adding the prefix of
 
 The fields themselves are documented on our [metadata schema page](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema)
 
+To query the RSS feed, you can use any valid [Lucene query syntax](http://lucene.apache.org/core/2_9_4/queryparsersyntax.html).  You can query by any field in the metadata schema, by date ranges (using [solr date formats](https://docs.lucidworks.com/display/lweug/Solr+Date+Format)), by keywords, or any combination of the above. 
+
+Here are some examples of valid queries: 
+
+- [/rss/?q=open AND science AND source:scitech](https://share-dev.osf.io/api/v1/app/6qajn/rss/?q=open AND science AND source:scitech)
+
+- [/rss/?q=tags:frogs](https://share-dev.osf.io/api/v1/app/6qajn/rss/?q=tags:frogs)
+
+- [/rss/?q=dateUpdated:[2014-10-01 TO 2014-10-10]](https://share-dev.osf.io/api/v1/app/6qajn/rss/?q=dateUpdated:[2014-10-01T00:00:00Z TO 2014-10-10T00:00:59Z])
+
+
+
 Using the SHARE Atom feed 
 ====
 
