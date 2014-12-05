@@ -20,3 +20,13 @@ Detailed information here:
 
 These endpoints are generated using the resync library: 
 - https://github.com/resync/resync
+
+### The Code
+
+In the code…
+All of these are generated in the OSF via an elasticsearch query
+routes are in : 
+- [osf/website/addons/app/routes.py](https://github.com/chrisseto/osf.io/blob/feature/modular-metadata/website/addons/app/routes.py#L83)
+
+Generated in: 
+- [/website/addons/app/views/crud/__init__.py](https://github.com/chrisseto/osf.io/blob/feature/modular-metadata/website/addons/app/views/crud/__init__.py#L172)
