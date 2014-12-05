@@ -2,8 +2,9 @@ Snapshot of Current Stats for scrAPI projects - As of December 4, 2014
 
 Github Repo: https://github.com/erinspace/scrapi_stats
 
-[Kibana Analysis](http://66.175.211.190:1337/index.html#/dashboard/file/guided.json)
-
+Kibana
+- [Kibana Analysis](http://66.175.211.190:1337/index.html#/dashboard/file/guided.json)
+- [Kibana Overview](http://www.elasticsearch.org/overview/kibana/)
 ## Harvester Names - for Reference
 
 <table>
