@@ -1,0 +1,32 @@
+## Experimental SHARE Push API Access  
+
+Right now, we have (very!) experimental Push API access for the SHARE Notification service. 
+
+The Push API accepts documents in the same [metadata schema](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema) as our notification outputs. 
+
+---
+
+### Sending content to the PUSH API
+
+For an example of this in action using python, see:  
+https://github.com/erinspace/SHARE_push_demo
+
+- Register an API key on the [share-dev site](ttps://share-dev.osf.io)
+    + [Create an account](https://share-dev.osf.io/) and sign in
+    + In the upper right hand corner, click the gear labeled "settings"
+    + On the left hand menu, click "Configure API Keys"
+    + Give your new key a name, and create a new API key by clicking "Create New Key"
+- Prepare your content. Your content should be in json format, with 2 fields.  
+```
+{
+    'source': 'your source name',
+    'events': [ { Your Events Here } ]
+}
+```
+
+- Each event should be in the same format as the [current metadata output](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema)
+  + Right now, malformed events are rejected. Better error reporting coming soon!          
+- POST your content to the SHARE push API - ```http://share-dev.osf.io/api/dev/share/``` along with your OSF API key as authorization.
+  + Note: for the time being, you'll have to set verify=False, this will be fixed soon.  
+- If your content was accepted, you'll receive a ```201 Response``` from the server! 
+- Check out the [share notification stream](https://share-dev.osf.io/api/v1/app/6qajn/) to see your pushed content
