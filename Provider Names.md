@@ -67,10 +67,6 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> DSpace at Texas State University </td>
     </tr>
     <tr>
-        <td> stcloud </td>
-        <td> theRepository at St. Cloud State </td>
-    </tr>
-    <tr>
         <td> trinity </td>
         <td> Digital Commons@Trinity </td>
     </tr>
