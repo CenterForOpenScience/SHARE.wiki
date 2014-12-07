@@ -1,10 +1,15 @@
-Snapshot of Current Stats for scrAPI projects - As of December 4, 2014
+
+## Realtime Analysis: 
+For analysis of documents currently in the SHARE Notification Service, check out Kibana!
+- [Kibana Analysis](http://66.175.211.190:1337/index.html#/dashboard/elasticsearch/Your%20Basic%20Dashboard)
+- [Kibana Overview](http://www.elasticsearch.org/overview/kibana/)
+
+
+## Snapshot of Current Stats for scrAPI projects 
+  - As of December 4, 2014
 
 Github Repo: https://github.com/erinspace/scrapi_stats
 
-Kibana
-- [Kibana Analysis](http://66.175.211.190:1337/index.html#/dashboard/elasticsearch/Your%20Basic%20Dashboard)
-- [Kibana Overview](http://www.elasticsearch.org/overview/kibana/)
 
 ## Harvester Names - for Reference
 
@@ -16,6 +21,10 @@ Kibana
     <tr>
         <td> calpoly </td>
         <td> Digital Commons at Cal Poly </td>
+    </tr>
+    <tr>
+        <td> cmu </td>
+        <td> Carnegie Mellon University Research Showcase </td>
     </tr>
     <tr>
         <td> clinicaltrials </td>
@@ -31,16 +40,16 @@ Kibana
     </tr>
 
     <tr>
-        <td> cmu </td>
-        <td> Carnegie Mellon University Research Showcase </td>
-    </tr>
-    <tr>
         <td> columbia  </td>
         <td> Columbia Adacemic Commons </td>
     </tr>
     <tr>
         <td> dataone </td>
         <td> DataONE: Data Observation Network for Earth </td>
+    </tr>
+    <tr>
+        <td> figshare </td>
+        <td> figshare </td>
     </tr>
     <tr>
         <td> mit </td>
@@ -65,6 +74,14 @@ Kibana
     <tr>
         <td> stcloud </td>
         <td> theRepository at St. Cloud State </td>
+    </tr>
+    <tr>
+        <td> texasstate </td>
+        <td> DSpace at Texas State University </td>
+    </tr>
+    <tr>
+        <td> trinity </td>
+        <td> Digital Commons@Trinity </td>
     </tr>
     <tr>
         <td> uceschol </td>
@@ -96,7 +113,6 @@ Kibana
     </tr>
     
 </table>
-
 ## Document Counts
 
 ### total - 241720
