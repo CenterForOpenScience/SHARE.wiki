@@ -118,27 +118,27 @@ Github Repo: https://github.com/erinspace/scrapi_stats
 ### total - 241720
 
     arxiv_oai, 49634
-crossref, 38448
-scitech, 18456
-dataone, 17022
-clinicaltrials, 8341
-figshare, 6853
-plos, 6351
-uwdspace, 3022
-mit, 1972
-upenn, 1452
-uceschol, 853
-vtechworks, 633
-opensiuc, 360
-columbia, 349
-calpoly, 283
-cmu, 278
-wayne, 273
-doepages, 66
-trinity, 32
-spdataverse, 14
-utaustin, 9
-pushtest, 3
+    crossref, 38448
+    scitech, 18456
+    dataone, 17022
+    clinicaltrials, 8341
+    figshare, 6853
+    plos, 6351
+    uwdspace, 3022
+    mit, 1972
+    upenn, 1452
+    uceschol, 853
+    vtechworks, 633
+    opensiuc, 360
+    columbia, 349
+    calpoly, 283
+    cmu, 278
+    wayne, 273
+    doepages, 66
+    trinity, 32
+    spdataverse, 14
+    utaustin, 9
+    pushtest, 3
 texasstate, 3
 stcloud, 2
 
