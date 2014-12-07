@@ -10,6 +10,10 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> Digital Commons at Cal Poly </td>
     </tr>
     <tr>
+        <td> cmu </td>
+        <td> Carnegie Mellon University Research Showcase </td>
+    </tr>
+    <tr>
         <td> clinicaltrials </td>
         <td> ClinicalTrials.gov </td>
     </tr>    
@@ -23,16 +27,16 @@ This is a temporary way to document the list of "short" names that are queriable
     </tr>
 
     <tr>
-        <td> cmu </td>
-        <td> Carnegie Mellon University Research Showcase </td>
-    </tr>
-    <tr>
         <td> columbia  </td>
         <td> Columbia Adacemic Commons </td>
     </tr>
     <tr>
         <td> dataone </td>
         <td> DataONE: Data Observation Network for Earth </td>
+    </tr>
+    <tr>
+        <td> figshare </td>
+        <td> figshare </td>
     </tr>
     <tr>
         <td> mit </td>
@@ -57,6 +61,18 @@ This is a temporary way to document the list of "short" names that are queriable
     <tr>
         <td> stcloud </td>
         <td> theRepository at St. Cloud State </td>
+    </tr>
+    <tr>
+        <td> texasstate </td>
+        <td> DSpace at Texas State University </td>
+    </tr>
+    <tr>
+        <td> stcloud </td>
+        <td> theRepository at St. Cloud State </td>
+    </tr>
+    <tr>
+        <td> trinity </td>
+        <td> Digital Commons@Trinity </td>
     </tr>
     <tr>
         <td> uceschol </td>
