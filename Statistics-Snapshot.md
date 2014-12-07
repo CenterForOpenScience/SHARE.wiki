@@ -6,7 +6,7 @@ For analysis of documents currently in the SHARE Notification Service, check out
 
 
 ## Snapshot of Current Stats for scrAPI projects 
-  - As of December 4, 2014
+  - As of December 7, 2014
 
 Github Repo: https://github.com/erinspace/scrapi_stats
 
@@ -115,7 +115,7 @@ Github Repo: https://github.com/erinspace/scrapi_stats
 </table>
 ## Document Counts
 
-### total - 241720
+### total - 251596
 
     arxiv_oai, 49634
     crossref, 38448
