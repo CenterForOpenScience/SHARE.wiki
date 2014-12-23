@@ -28,6 +28,10 @@ Here are some examples of valid queries:
 - [/rss/?q=dateUpdated:[2014-10-01 TO 2014-10-10]](https://share-dev.osf.io/api/v1/app/6qajn/rss/?q=dateUpdated:[2014-10-01T00:00:00Z TO 2014-10-10T00:00:59Z])
 
 
+### Normalized json inside the rss feed
+
+If you'd like the complete normalized record in json format along with your rss feed content, you can simply add /?extended=True to the end of the rss feed query. 
+- [/rss/?extended=True](https://share-dev.osf.io/api/v1/app/6qajn/rss/?extended=True)
 
 Using the SHARE Atom feed 
 ====
