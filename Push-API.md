@@ -26,11 +26,13 @@ https://github.com/erinspace/SHARE_push_demo
   - source is the name that you'd like to appear as the source on the notification service. 
   - events is a list of individual events that you'd like to send to the notification service. 
 
-### Formatting the Events
+#### Formatting the Events
 
 - Each event should be in the same format as the [current metadata output](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema)
   + Right now, malformed events are rejected. 
-  + The reason for rejection along with specific instructions on how to fix the submission are included along in the text of the server response.         
+  + The reason for rejection along with specific instructions on how to fix the submission are included along in the text of the server response.   
+
+#### Sending you Events      
 - POST your content to the SHARE push API - ```http://share-dev.osf.io/api/dev/share/``` along with your OSF API key as authorization.
   + Note: for the time being, you'll have to set verify=False, this will be fixed soon.  
 - If your content was accepted, you'll receive a ```201 Response``` from the server! 
