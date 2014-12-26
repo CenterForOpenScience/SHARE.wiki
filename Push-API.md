@@ -34,6 +34,8 @@ https://github.com/erinspace/SHARE_push_demo
 
 #### Sending you Events      
 - POST your content to the SHARE push API - ```http://share-dev.osf.io/api/dev/share/``` along with your OSF API key as authorization.
-  + Note: for the time being, you'll have to set verify=False, this will be fixed soon.  
+  + Note: for the time being, the server verification is not 100% set up, so when making the API request you'll have to disable verification. 
+  + If you're using the requests module in python like in this [example pusher](https://github.com/erinspace/SHARE_push_demo), you'll have to set verify=False for the push request
+  + This will be fixed soon!  
 - If your content was accepted, you'll receive a ```201 Response``` from the server! 
 - Check out the [share notification stream](https://share-dev.osf.io/api/v1/app/6qajn/) to see your pushed content
