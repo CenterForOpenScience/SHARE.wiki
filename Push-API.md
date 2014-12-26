@@ -39,4 +39,6 @@ https://github.com/erinspace/SHARE_push_demo
   + Right now, malformed events are rejected, and send a ```400 response```. 
   + The reason for rejection along with specific instructions on how to fix the submission are included along in the text of the server response.  
   + An example of how to see this helpful text with python is included in the [example pusher](https://github.com/erinspace/SHARE_push_demo)
+
+#### See your pushed content in Notifications! 
 - Check out the [share notification stream](https://share-dev.osf.io/api/v1/app/6qajn/) to see your pushed content
