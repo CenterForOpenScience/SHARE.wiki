@@ -29,8 +29,6 @@ https://github.com/erinspace/SHARE_push_demo
 #### Formatting the Events
 
 - Each event should be in the same format as the [current metadata output](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema)
-  + Right now, malformed events are rejected. 
-  + The reason for rejection along with specific instructions on how to fix the submission are included along in the text of the server response.   
 
 #### Sending you Events      
 - POST your content to the SHARE push API - ```http://share-dev.osf.io/api/dev/share/``` along with your OSF API key as authorization.
@@ -38,4 +36,6 @@ https://github.com/erinspace/SHARE_push_demo
   + If you're using the requests module in python like in this [example pusher](https://github.com/erinspace/SHARE_push_demo), you'll have to set verify=False for the push request
   + This will be fixed soon!  
 - If your content was accepted, you'll receive a ```201 Response``` from the server! 
+  + Right now, malformed events are rejected, and send a ```400 response```. 
+  + The reason for rejection along with specific instructions on how to fix the submission are included along in the text of the server response.  
 - Check out the [share notification stream](https://share-dev.osf.io/api/v1/app/6qajn/) to see your pushed content
