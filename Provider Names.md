@@ -51,6 +51,10 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> Public Library Of Science </td>
     </tr>
     <tr>
+        <td> pubmed </td>
+        <td> PubMed Central </td>
+    </tr>
+    <tr>
         <td> spdataverse </td>
         <td> Scholars Portal Dataverse </td>
     </tr>
