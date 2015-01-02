@@ -85,6 +85,8 @@ And if we want the response to be extra legible we can add underscore:
 
 ## Getting the most recent titles from a source
 
+_Note: this does not actually return the most recent item, yet. We're working on that. This will be updated as soon as we have a way to ensure the item returned is the most recent addition to the NS._
+
 To get the most recent records from a particular source, you need to know the key for that source. See the section above to learn how to find the keys of all the sources in the NS. Once you have your key, include it in a JSON query like the example here, which we will call "stcloud.json":
 
 ```
