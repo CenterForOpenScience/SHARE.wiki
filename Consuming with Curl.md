@@ -4,7 +4,7 @@ This tutorial explores the [SHARE Notification Service](https://github.com/Cente
 
 ## Getting Set Up
 
-This tutorial will use the [bash](http://www.gnu.org/software/bash/) shell (though in a simple enough way that most any Unix shell should do the trick), [curl](http://curl.haxx.se) which is available on most Unix and Mac systems and [underscore](https://github.com/ddopson/underscore-cli) which is not very common yet and requires that [Node.js](http://nodejs.org) be installed. On most Macs this boils down to:
+This tutorial will use the [bash](http://www.gnu.org/software/bash/) shell (though in a simple enough way that most any Unix shell should do the trick), [curl](http://curl.haxx.se) which is available on most Unix and Mac systems, and [underscore](https://github.com/ddopson/underscore-cli) which is not very common yet and requires that [Node.js](http://nodejs.org) be installed. On most Macs this boils down to:
 
 1. [Download and install Node.js.](http://nodejs.org/#download)
 2. In a terminal window do the following to install underscore:
@@ -57,13 +57,13 @@ To try a real ES query, though, we have to add POST to the mix. Since ES querys 
 }
 ```
 
-This will simply retrieve the first record in the NS dataset. Try it:
+Send it off to elasticsearch like this:
 
 ```
 % curl -s $OSF -H "Content-Type: application/json" --data-binary @sources.json
 ```
 
-That should return a blob of JSON describing all the sources in the NS.
+ES should return a blob of JSON describing all the sources in the NS.
 
 Let's create a bash alias to make this easier to manage in future examples:
 
@@ -71,13 +71,13 @@ Let's create a bash alias to make this easier to manage in future examples:
 % alias OSFCURL='curl -s $OSF -H "Content-Type: application/json" --data-binary'
 ```
 
-Now we can simplify the call to:
+Now we can simplify the submission of an elasticsearch query to OSF as so:
 
 ```
 % OSFCURL @sources.json
 ```
 
-And if we want the response to be extra legible we can add underscore:
+And if we want the response to be extra legible we can pipe the resulting JSON to underscore:
 
 ```
 % OSFCURL @sources.json | underscore pretty
