@@ -10,3 +10,5 @@ Here are some examples of valid queries:
 - [?q=tags:frogs](https://share-dev.osf.io/api/v1/app/6qajn/rss/?q=tags:frogs)
 
 - [?q=dateUpdated:[2014-10-01 TO 2014-10-10]](https://share-dev.osf.io/api/v1/app/6qajn/?q=dateUpdated:[2014-10-01T00:00:00Z TO 2014-10-10T00:00:59Z])
+
+Even more flexibility is available via the elasticsearch query dsl, see more on our page about [consuming the NS with curl](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Curl).
