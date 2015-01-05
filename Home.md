@@ -1,6 +1,6 @@
 Welcome! You have found the technical home of SHARE Notification Service development. Please remember that we are in the very early stages of development, not even out of the prototype phase yet, so much of what is documented here will likely change in significant ways before we go into beta and full production. We would love to hear your ideas, just leave them as [issues here on GitHub](https://github.com/CenterForOpenScience/SHARE/issues).
 
-The current SHARE Notification Service demo is (usually) available at [http://share-dev.osf.io](http://share-dev.osf.io). It includes:
+The current SHARE Notification Service demo is (usually) available at [http://share-dev.osf.io](https://share-dev.osf.io/api/v1/app/6qajn/). It includes:
 
 - [Presentation on the Basics of the SHARE Notification Service](https://docs.google.com/presentation/d/1VhapT-OnLo8vGqMrI8Aov3oyAD6FlWoRlXjerM3pwb0/edit?usp=sharing)
 - [Demonstration search interface](https://share-dev.osf.io/search/) (just to explore the data, the NS is not really about search)
