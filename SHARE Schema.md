@@ -79,6 +79,20 @@ Example:
         "normalizeFinished": "2014-08-12T00:00:41.467586",
         "normalizeStarted": "2014-08-12T00:00:41.466047",
         "normalizeTaskCreated": "2014-08-12T00:00:18.118839"
+    },
+    "raw": "http://173.255.232.219/archive/pubmed/b2FpOnB1Ym1lZGNlbnRyYWwubmloLmdvdjo0Mjc3MzIw/2014-1231T00:01:17.449590/raw.xml",
+    "meta": {
+        "docHash": "21b951f3ee32e442fd79ff30f4041510",
+        "uids": [
+            "5f32d712321186e45b3cc3bdf2d389e9",
+            "ec7bfe7d27c7bd686e2b485c86acfe69",
+            "101002ijc290625f32d712321186e45b3cc3bdf2d389e9",
+            "oaipubmedcentralnihgov4277320"
+        ]
+    },
+    "_id": "54a342e7b5e9d743536f0da7",
+    "attached": {
+        "pmid": "54a342e6b5e9d743536f0da5"
     }
 }
 ```
