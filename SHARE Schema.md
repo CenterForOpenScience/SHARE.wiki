@@ -3,7 +3,9 @@ Current Metadata Schema
 
 ##### Here is the current state of our schema for resources consumed for SHARE - this schema will be updated as the SHARE service matures. (Note: "String," below, refers to a unicode object.)
 
-##### The schema is broken into two parts - one containing the items collected directly from the source, that will be relevant to consumers of the notification service, and one listing mostly internal notification service identifiers. 
+##### The schema is broken into two parts - 
+* one containing the items collected directly from the source, that will be relevant to consumers of the notification service
+* one listing mostly internal notification service identifiers. 
 
 -----
 Items collected directly from the source
@@ -16,9 +18,10 @@ Items collected directly from the source
 * **source** - a string identifying where the resource came from
 * **dateCreated** - string indicating when the resource was first created or published, in ISO 8601 format
 * **dateUpdated** - string indicating when the resource was last updated in the home repository, in ISO 8601 format
-* **timestamps** - These ISO formatted timestamps are added by scrAPI after the document has been processed - so no need to actually include them in your input schema!
+
 
 Items added for internal processing
+* **timestamps** - These ISO formatted timestamps are added by scrAPI after the document has been processed
 * **raw** - The location of the raw document (xml or json)
 * **attached** - Indicates relations to nodes and other pieces of metadata - for internal OSF use
  * **nid** - node attached to
