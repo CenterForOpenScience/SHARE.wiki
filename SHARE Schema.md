@@ -1,9 +1,9 @@
 Current Metadata Schema
 -----
 
-#### Here is the current state of our schema for resources consumed for SHARE - this schema will be updated as the SHARE service matures. (Note: "String," below, refers to a unicode object.)
+##### Here is the current state of our schema for resources consumed for SHARE - this schema will be updated as the SHARE service matures. (Note: "String," below, refers to a unicode object.)
 
-#### The schema is broken into two parts - one containing the items collected directly from the source, that will be relevant to consumers of the notification service, and one listing mostly internal notification service identifiers. 
+##### The schema is broken into two parts - one containing the items collected directly from the source, that will be relevant to consumers of the notification service, and one listing mostly internal notification service identifiers. 
 
 -----
 Items collected directly from the source
