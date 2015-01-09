@@ -2,7 +2,8 @@ Current Metadata Schema
 -----
 
 Here is the current state of our schema for resources consumed for SHARE - this schema will be updated as the SHARE service matures. (Note: "String," below, refers to a unicode object.)
-
+-----
+Items collected directly from the source
 * **title**- string representing title of the resource
 * **contributors** - a list of dictionaries containing prefix, given, middle, family, suffix, email, and ORCID of contributors.
 * **id** - a dictionary of unique IDs given to the resource based on the particular publication we’re accessing. Should include an entry for a URL that links to the original resource, a DOI, and a service-specific ID 
@@ -13,6 +14,22 @@ Here is the current state of our schema for resources consumed for SHARE - this 
 * **dateCreated** - string indicating when the resource was first created or published, in ISO 8601 format
 * **dateUpdated** - string indicating when the resource was last updated in the home repository, in ISO 8601 format
 * **timestamps** - These ISO formatted timestamps are added by scrAPI after the document has been processed - so no need to actually include them in your input schema!
+
+Items added for internal processing
+* **raw** - The location of the raw document (xml or json)
+* **attached** - Indicates relations to nodes and other pieces of metadata - for internal OSF use
+ * **nid** - node attached to
+ * **pid** - project attached to
+ * **pmid** - the "parent" event
+ * **cmids** - the "children" of this event
+* **collisionCategory** - added for rough proximity to original publication - internal use
+* **meta** - internal event processing
+ * **docHash** - the md5 of the raw document
+ * **uid** - a list of unique identifies for the given event
+* **_id** - The primary key of the mongo object  - for internal use
+* **isResource** - Indicates whether the data is a resource or not - for internal use
+* **links** -  used in resources, a list of dictionaries containing URIs from any provider that provided information used to create this aggregate
+
 
 Example:
 
