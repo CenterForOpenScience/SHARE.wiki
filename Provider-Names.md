@@ -95,6 +95,10 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> ResearchWorks at the University of Washington </td>
     </tr>
     <tr>
+        <td> valposcholar </td>
+        <td> Valparaiso University ValpoScholar </td>
+    </tr>
+    <tr>
         <td> vtechworks </td>
         <td> Virginia Tech VTechWorks </td>
     </tr>
