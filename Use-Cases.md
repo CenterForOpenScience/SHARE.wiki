@@ -1,5 +1,5 @@
+[NS Use Case]
 ## Reporting of resources from publishers
-
 A researcher is publishing an article with a CHORUS-enabled publisher. When CHORUS issues notification of publication, SHARE gets a copy via CrossRef. SHARE stores metadata related to this event (such as the source, the date of release, the researcher's ORCID, funding agency, grant ID, and the DOI of the publication at its publisher) in the notification service event digest.
 
 **Layers Involved**
@@ -19,6 +19,7 @@ A researcher is publishing an article with a CHORUS-enabled publisher. When CHOR
 
 ----
 
+[NS Use Case]
 ## Reporting of resources from local repository
 
 A researcher submits unpublished work to their local SHARE-enabled institutional repository. The repository collects ORCID, funder, and grant number associated with the work. Repository sends report of the submission with a Handle to the SHARE notification service. SHARE stores the event in its digest. 
@@ -44,6 +45,7 @@ A researcher submits unpublished work to their local SHARE-enabled institutional
 
 ----
 
+[NS Use Case]  -  [Registry Use Case]
 ## Notification of events bounded by institution via email
 
 Staff at the university office of sponsored research want to be alerted to any new publication or data set arising from researchers at the university. They visit the SHARE dashboard and set up an email alert so that SHARE emails them a copy of the metadata for any new event which appears to be affiliated with the university.
@@ -63,6 +65,7 @@ Manager of an institutional repository set up email alerts so that SHARE emails 
 
 ----
 
+[NS Use Case]  -  [Registry Use Case]
 ## Notification of events bounded by funder via feed
 
 A funding agency manages a system that registers all new work arising from projects funded by the agency. In order to learn about resources not reported directly to them by principal investigators and project staff, they arrange for a feed of SHARE notifications relating to their agency. These notifications are integrated into their registry so that appropriate references can by copied from SHARE with little additional effort.
@@ -83,6 +86,7 @@ While it is easy to conceptualize this as SHARE "pushing" notifications to the a
 
 ----
 
+[NS Use Case]
 ## Automatically directing SHARE data to campus profile
 
 The researcher registers her ORCID in the campus CRIS to make it even easier to update her profile. New notifications in SHARE bearing her ORCID now get automatically imported into her workspace for review and addition to the CRIS profile.
@@ -98,6 +102,7 @@ The researcher registers her ORCID in the campus CRIS to make it even easier to 
 
 ----
 
+[NS Use Case]
 ## Facilitating worldwide collaboration
 
 A publisher wants to get the word out about the research release events represented by their publication, but they are not satisfied with just communicating this to a United States audience. They report these events to SHARE because of SHARE's collaborations with Jisc in the UK, OpenAIRE in Europe, and other research awareness services around the world.
@@ -110,4 +115,58 @@ A publisher wants to get the word out about the research release events represen
 
 **Potential Requirements**
 - Worldwide metadata and interoperation standards.
+
+----
+[Registry Use Case]
+## Searching for resources related to author
+
+*[NOTE: This is not a Notification Service use case.]*
+
+An administrative assistant is looking for all publications by faculty member in past year in order to complete a faculty dossier for the year. The assistant visits the SHARE dashboard, provides the faculty member's ORCID and bounds the search by the previous calendar year. SHARE provides list of resources from its registry with an option to export the list in CSV form.
+
+**Layers Involved**
+- Registry, Discovery
+
+**Challenges**
+- Unclear what formats for export would be most helpful.
+- Variety of resource types in registry may make uniform export of metadata difficult.
+
+**Potential Requirements**
+- Widespread adoption of ORCID would make author identification more feasible.
+
+
+----
+
+[Registry Use Case]
+## Monitoring resources related to funder
+
+[NOTE: This is not a Notification Service use case.]
+
+A grant administrator compiling the outcomes of a grant visits the SHARE dashboard and looks up their FundRef identifier. SHARE produces a list of the most recent resources reported that related to that funder. The administrator further limits the results to a set of researchers identified by ORCID who participate in the grant project. From this list the administrator finds three resources that are outcomes of the grant but had not yet been reported through university channels.
+
+**Layers Involved**
+- Registry, Discovery
+
+**Challenges**
+- Many sources may not report ORCID or FundRef identifiers.
+- What dates indicate recency? Date of publication? Date of report to SHARE?
+
+**Potential Requirements**
+- Faceted searching of discovery system.
+
+
+----
+[Registry Use Case]
+## Updating campus researcher profile
+
+An institutional policy makes it mandatory for a researcher to keep her list of publications up to date in the institution's CRIS system. Instead of filling out the metadata by hand, the research adds individual items to the CRIS based on metadata retrieved from SHARE after searching on her own name through a live lookup integration between the CRIS and SHARE.
+
+**Layers Involved**
+- Registry
+
+**Challenges**
+- Ambiguous names present problems for researchers.
+
+**Potential Requirements**
+- API for searching SHARE registry and returning the data to local CRIS for presentation.
 
