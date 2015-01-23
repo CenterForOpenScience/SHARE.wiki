@@ -23,4 +23,6 @@
 
 [Experimental Push API](https://github.com/CenterForOpenScience/SHARE/wiki/Push-API)
 
+[Use Cases](https://github.com/CenterForOpenScience/SHARE/wiki/Use-Cases)
+
 SHARE is a project of the [ARL](http://arl.org), [AAU](http://www.aau.edu), and [APLU](http://www.aplu.org). Development of the SHARE Notification Service is being carried out in partnership with the [Center for Open Science](http://cos.io) and is supported by generous funding from The Institute of Museum and Library Services (IMLS) and the Alfred P. Sloan Foundation.
