@@ -1,41 +1,38 @@
-Creating a harvester using scrAPI tools
+Creating a custom harvester using scrAPI tools
 ===========
 
-Harvesters for the SHARE project use a variety of different tools to consume information from various APIs and output that information in one normalized format, in part using tools provided within [scrapi](https://github.com/chrisseto/scrapi).  For more information about scrapi, see the [GitHub repo](https://github.com/chrisseto/scrapi). 
+Many harvesters for the SHARE project are written for providers with an OAI-PMH endpoint, and can be written very quickly by creating an instance of a oai harvester class. However, many other providers have a custom data output that requires a bit more of a custom implementation. 
 
-Here's what a typical harvester looks like: 
+Here's how to create a custom harvester using tools provided within [scrapi (https://github.com/chrisseto/scrapi).  For more information about scrapi, see the [GitHub repo](https://github.com/chrisseto/scrapi). 
+
+Here's what a typical custom harvester looks like: 
 
 consumer.py
 -----
 ```python
-#!/usr/bin/env python
 
+## Consumer for the CrossRef metadata service
 from __future__ import unicode_literals
 
+import json
+import requests
+from datetime import date, timedelta
+
+from dateutil.parser import parse
 from nameparser import HumanName
-from dateutil.parser import *
+
 from scrapi.linter import lint
 from scrapi.linter.document import RawDocument, NormalizedDocument
 
-NAME = 'name_of_your_source'  # lowercase, no punctuation
-DEFAULT_ENCODING = 'utf-8'
+NAME = 'crossref'
+
+DEFAULT_ENCODING = 'UTF-8'
+
 record_encoding = None
 
 
-def consume(days_back=1):
-    results = # Get results from your service
-    record_encoding = # Get encoding (ex/ UTF-8) from your service
-    for record in records:
-        results_list.append(RawDocument({
-                'doc': result,
-                'source': NAME,
-                'docID': id,
-                'filetype': 'xml'
-        }))
-    return results_list  # a list of raw documents
-
-
 def copy_to_unicode(element):
+
     encoding = record_encoding or DEFAULT_ENCODING
     element = ''.join(element)
     if isinstance(element, unicode):
@@ -44,25 +41,39 @@ def copy_to_unicode(element):
         return unicode(element, encoding=encoding)
 
 
-def get_ids(doc, raw_doc):
-    service_id = raw_doc.get('docID')
-    return {'serviceID': service_id, 'url': url, 'doi':doi}
+def consume(days_back=0):
+    base_url = 'http://api.crossref.org/v1/works?filter=from-pub-date:{},until-pub-date:{}&rows=1000'
+    start_date = date.today() - timedelta(days_back)
+    url = base_url.format(str(start_date), str(date.today()))
+    print(url)
+    data = requests.get(url)
+    doc = data.json()
 
+    records = doc['message']['items']
 
-def get_date_updated(doc):
-    date_updated =  # get the date the metadata was updated
-    return copy_to_unicode(parse(date_updated).isoformat())
+    doc_list = []
+    for record in records:
+        doc_id = record['DOI'] or record['URL']
+        doc_list.append(RawDocument({
+            'doc': json.dumps(record),
+            'source': NAME,
+            'docID': doc_id,
+            'filetype': 'xml'
+        }))
 
-
-def get_date_created(doc):
-    date_created =  # get the date the item/resource was created
-    return copy_to_unicode(parse(date_created).isoformat())
+    return doc_list
 
 
 def get_contributors(doc):
-    raw_contributors = [...]  # get list of contributors
     contributor_list = []
-    for person in raw_contributors:
+    contributor_dict_list = doc.get('author') or []
+    full_names = []
+    orcid = ''
+    for entry in contributor_dict_list:
+        full_name = '{} {}'.format(entry.get('given'), entry.get('family'))
+        full_names.append(full_name)
+        orcid = entry.get('ORCID') or ''
+    for person in full_names:
         name = HumanName(person)
         contributor = {
             'prefix': name.title,
@@ -71,80 +82,79 @@ def get_contributors(doc):
             'family': name.last,
             'suffix': name.suffix,
             'email': '',
-            'ORCID': ''
+            'ORCID': orcid
         }
         contributor_list.append(contributor)
+
     return contributor_list
 
 
-def get_tags(doc):
-    tags = [...]  # get list of tags or keywords
-    return [copy_to_unicode(tag.lower()) for tag in tags]
+def get_ids(doc, raw_doc):
+    ids = {}
+    ids['url'] = doc.get('URL')
+    ids['doi'] = doc.get('DOI')
+    ids['serviceID'] = raw_doc.get('docID')
+    return ids
 
 
 def get_properties(doc):
-    # get any properties provided by your service from the doc
     properties = {
-        'permissions':
-        {
-            'copyrightStatement': copy_to_unicode(rights),
-            'copyrightYear': copy_to_unicode(copyright_year),
-            'copyrightHolder': copy_to_unicode(copyright_holder),
-            'license': copy_to_unicode(license),
-        },
-        'identifiers': identifiers, # can be a list, unicode
         'published-in': {
-            'journal-ids': journal_ids,  # list, unicode
-            'journal-title': copy_to_unicode(journal_title),
-            'issn': copy_to_unicode(issn),
-            'volume': copy_to_unicode(volume),
-            'issue': copy_to_unicode(issue),
+            'journalTitle': doc.get('container-title'),
+            'volume': doc.get('volume'),
+            'issue': doc.get('issue')
         },
-        'author-affiliations': affliations,  # list, unicode
-        'permissions': {
-            'copyrightStatement': copy_to_unicode(statement),
-            'copyrightYear': copy_to_unicode(copyright_year),
-            'copyrightHolder': copy_to_unicode(right_holder),
-            'license': copy_to_unicode(license),
-        }
-        'publisherInfo': { 
-	        'publisher': copy_to_unicode(publisher_name),
-	        'publisherSponsor': copy_to_unicode(sponsor),
-	        'publisherAvailability': copy_to_unicode(avail),
-	        'publisherResearch': copy_to_unicode(research),
-	        'publisherCountry': copy_to_unicode(pub_country),
-	    },   
-        'format': copy_to_unicode(dcformat),
-        'source': copy_to_unicode(source),
-        'language': copy_to_unicode(language),
-        'relation': copy_to_unicode(relation),
-        'type': copy_to_unicode(dctype),
+        'publisher': doc.get('publisher'),
+        'type': doc.get('type'),
+        'ISSN': doc.get('ISSN'),
+        'ISBN': doc.get('ISBN'),
+        'member': doc.get('member'),
+        'score': doc.get('score'),
+        'issued': doc.get('issued'),
+        'deposited': doc.get('deposited'),
+        'indexed': doc.get('indexed'),
+        'page': doc.get('page'),
+        'issue': doc.get('issue'),
+        'volume': doc.get('volume'),
+        'referenceCount': doc.get('reference-count'),
+        'updatePolicy': doc.get('update-policy'),
+        'depositedTimestamp': doc['deposited'].get('timestamp')
     }
     return properties
 
 
-def normalize(raw_doc, timestamp):  # takes 1 record/raw doc at a time
-    doc =  # get information from raw_doc using an xml or json parser
-    title =  # get item's title from the doc
-    description =   # get item's description/abstract from the doc
+def get_tags(doc):
+    tags = (((doc.get('subject') or []) + doc.get('container-title'))) or []
+    return [tag.lower() for tag in tags]
+
+
+def get_date_updated(doc):
+    issued_date_parts = doc['issued'].get('date-parts') or []
+    date = ' '.join([str(part) for part in issued_date_parts[0]])
+    isodateupdated = parse(date).isoformat()
+    return copy_to_unicode(isodateupdated)
+
+
+def normalize(raw_doc):
+    doc_str = raw_doc.get('doc')
+    doc = json.loads(doc_str)
 
     normalized_dict = {
-        'title': copy_to_unicode(title),
+        'title': (doc.get('title') or [''])[0],
         'contributors': get_contributors(doc),
         'properties': get_properties(doc),
-        'description': copy_to_unicode(description),
-        'tags': get_tags(doc),
+        'description': (doc.get('subtitle') or [''])[0],
         'id': get_ids(doc, raw_doc),
         'source': NAME,
         'dateUpdated': get_date_updated(doc),
-        'dateCreated': get_date_created(doc),
+        'tags': get_tags(doc)
     }
 
     return NormalizedDocument(normalized_dict)
 
 
 if __name__ == '__main__':
-    lint(consume, normalize) 
+    print(lint(consume, normalize))
 ```
 
 __scrapi__  
