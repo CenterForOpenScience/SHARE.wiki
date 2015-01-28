@@ -4,7 +4,7 @@
 
 [Technical Overview](https://github.com/CenterForOpenScience/SHARE/wiki/Technical-Overview)
 
-[Creating a Harvester](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-creation)
+[Creating a Harvester](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-creation) using [OAI PMH classes]() or writing a [custom configuration](https://github.com/CenterForOpenScience/SHARE/wiki/Custom-Harvester-Creation)
 
 [Installing a Harvester Outside of ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-installation)
 
