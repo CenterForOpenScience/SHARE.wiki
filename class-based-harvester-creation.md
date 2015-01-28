@@ -65,7 +65,7 @@ To create a class-based harvester, follow these steps:
 
 
 3. Create a github repo for your harvester, and add all of your files.
-- Here's the [github repo for the CalPoly Harvester](https://github.com/erinspace/CalPoly)
+ - Here's the [github repo for the CalPoly Harvester](https://github.com/erinspace/CalPoly)
 
 4. Create the configuration file for your harvester. 
 
