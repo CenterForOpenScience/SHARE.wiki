@@ -6,13 +6,13 @@ For every provider, there are a few sources of essential data that are important
 
 ### URL
 
-source | number | what we collect | other fields | notes
--------|--------|------------------------|-------|------
-crossref | one | URL | n/a | 
-DOEpages | one | ```<dcq:identifier-citation>``` |
-DataOne | multiple | ```<str name="dataUrl">``` | ```<str name="id">, <str name="identifier">, <str name="sku">, <arr name="documents">, <str name="fileID">``` | 
-figshare | multiple | ```record['url']``` | ```record['doi'], record['links']``` | not every entry has links
-PLOS | one | ```<str name="id">``` |  | doi used to format URL
+source | what we collect | other fields | notes
+-------|-----------------|--------------|------
+crossref | ```record['URL']``` |  | 
+DOEpages | ```<dcq:identifier-citation>``` |
+DataOne | ```<str name="dataUrl">``` | ```<str name="id">, <str name="identifier">, <str name="sku">, <arr name="documents">, <str name="fileID">``` | 
+figshare | ```record['url']``` | ```record['doi'], record['links']``` | not every entry has links
+PLOS | ```<str name="id">``` |  | doi used to format URL
 scitech | ```<dcq:identifier-citation>``` | ```<dcq:identifier-purl type="application/pdf">, <dcq:identifier-purl type="application/msword">```
 
 
