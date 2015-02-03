@@ -19,9 +19,9 @@ scitech | ```<dcq:identifier-citation>``` | ```<dcq:identifier-purl type="applic
 ### Service ID
 source | what we collect | other ids | notes
 -------|-----------------|-----------|-------
-crossref | DOI | URL | no crossref-unique ID
+crossref | ```record['DOI']''' | ```record['URL']``` | no crossref-unique ID
 DOEpages | ```<dc:ostiId>``` | |
-DataOne  | ```<str name="id">``` |  | id is a full url doi
+DataOne  | ```<str name="id">``` |  | id is a doi in full url format
 figshare | article_id | DOI | ```<str name="identifier">```
 PLOS | ```<str name="id">``` | ```<str name="eissn">``` | 
 scitech | ```<dc:ostiId>``` | ```<dc:doi>, <dc:identifier>, <dc:identifierReport>, <dcq:identifierDOEcontract>, <dc:identifierOther>, <dcq:identifier-citation>``` | DOIs not consistent, identifiers sometimes have legacy IDs
@@ -37,3 +37,25 @@ figshare | ```record['modified_date']``` | ```record['published_date']```|
 PLOS | ```<date name="publication_date">``` |  | 
 scitech | ```<dc:dateEntry>``` | ```<dc:date>``` | 
 
+---
+
+## Providers with OAI-PMH data
+All providers that have an OAI-PMH feed are currently being harvested using our [OAI-PMH harvester base classes](). So, the locations of these collected items are common among all OAI-PMH providers. Unless specified in the header, all locations are within the body of each record.
+
+### URL
+
+ what we collect | other fields | notes
+-----------------|--------------|------
+record['URL'] | ```<identifier>``` | many IDs, including some PDFs
+
+
+### Service ID
+what we collect | other ids | notes
+----------------|-----------|-------
+```<header><identifier>``` | ```<identifier>``` | many identifiers possible in each record
+
+
+### Date
+what we collect | other dates | notes
+----------------|-------------|-------
+```<header><datestamp>``` | ```<date>``` | Many sources have many "date" fields per record
