@@ -19,10 +19,10 @@ scitech | ```<dcq:identifier-citation>``` | ```<dcq:identifier-purl type="applic
 ### Service ID
 source | what we collect | other ids | notes
 -------|-----------------|-----------|-------
-crossref | ```record['DOI']''' | ```record['URL']``` | no crossref-unique ID
+crossref | ```record['DOI']``` | ```record['URL']``` | no crossref-unique ID
 DOEpages | ```<dc:ostiId>``` | |
 DataOne  | ```<str name="id">``` |  | id is a doi in full url format
-figshare | article_id | DOI | ```<str name="identifier">```
+figshare | ```record['article_id']``` | ```record['DOI']``` | ```<str name="identifier">```
 PLOS | ```<str name="id">``` | ```<str name="eissn">``` | 
 scitech | ```<dc:ostiId>``` | ```<dc:doi>, <dc:identifier>, <dc:identifierReport>, <dcq:identifierDOEcontract>, <dc:identifierOther>, <dcq:identifier-citation>``` | DOIs not consistent, identifiers sometimes have legacy IDs
 
