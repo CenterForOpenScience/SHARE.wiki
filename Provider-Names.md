@@ -75,7 +75,7 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> Digital Commons@Trinity </td>
     </tr>
     <tr>
-        <td> uceschol </td>
+        <td> ucescholership </td>
         <td> California Digital Library eScholarship System </td>
     </tr>
     <tr>
@@ -83,7 +83,7 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> University of Illinois at Urbana-Champaign Illinois Digital Enviornment for Access to Learning and Scholarship </td>
     </tr>
     <tr>
-        <td> upenn </td>
+        <td> upennsylvania </td>
         <td> University of Pennsylvania Scholarly Commons </td>
     </tr>
     <tr>
@@ -99,11 +99,11 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> Valparaiso University ValpoScholar </td>
     </tr>
     <tr>
-        <td> vtechworks </td>
+        <td> vtech </td>
         <td> Virginia Tech VTechWorks </td>
     </tr>
     <tr>
-        <td> wayne </td>
+        <td> waynestate </td>
         <td> DigitalCommons@WayneState </td>
     </tr>
     
