@@ -1,7 +1,9 @@
-# Making a classed based harvester
+# Making a class based harvester
 ----
 
 If you're creating a harvester for a service that uses OAI-PMH, you can create a harvester using scrapi classes that will harvest data and send normalized data through the SHARE pipeline. 
+
+Your harvester will live in the [scrapi harvesters directory](https://github.com/fabianvf/scrapi/tree/develop/scrapi/consumers) along with the other harvesters.
 
 This class based harvester will make calls to the specified OAI PMH service using the ListRecords verb  and the oai_dc namespace, with a date range of one day in the past.
 
@@ -9,7 +11,9 @@ You can find the base class definition for the OAI PMH class in the scrapi code,
 
 To create a class-based harvester, follow these steps: 
 
-1. Create a file named ```__init__.py``` where you will create an instance of the harvester class. 
+1. Fork the [scrapi](https://github.com/fabianvf/scrapi/) repo, and create your own harvester in a folder with the same name under the [scrapi/consumers directory](https://github.com/fabianvf/scrapi/tree/develop/scrapi/consumers).
+
+2. Within your new harvester folder, create a file named ```__init__.py``` where you will create an instance of the harvester class. 
 
     Your ```__init__.py``` will have 3 main parts:   
     -  The imports section at the top, where you'll import the base OAI harvester class  
@@ -48,30 +52,7 @@ To create a class-based harvester, follow these steps:
     normalize = calpoly.normalize
     ```
 
-
-2. Create your requirements.txt and dev-requirements.txt files. They should be the same as other class-based harvesters.
-
-    Here are examples of what the files should look like: 
-
-    - requirements.txt
-    ```
-    lxml==3.4.0
-    requests==2.4.1
-    nameparser==0.3.3
-    python-dateutil==2.2
-    ```
-
-    - dev-requirements.txt
-    ```
-    git+http://github.com/chrisseto/scrapi.git
-    -r requirements.txt
-    ```
-
-
-3. Create a github repo for your harvester, and add all of your files.
- - Here's the [github repo for the CalPoly Harvester](https://github.com/erinspace/CalPoly)
-
-4. Create the configuration file for your harvester. 
+3. Create the configuration file for your harvester inside the [consumer manifests](https://github.com/fabianvf/scrapi/tree/develop/scrapi/settings/consumerManifests) folder. 
 
     It will be a json file with a number of parameters set:  
     - days: the day range you'd like your harvester to be run
@@ -96,4 +77,4 @@ To create a class-based harvester, follow these steps:
     }
     ```
 
-5. Create a pull request to add your configuration file to the repo [ScrapiConsumers](https://github.com/chrisseto/scrapiConsumers)
+5. Create a pull request to add your new harvester and configuration file to the [scrapi](https://github.com/fabianvf/scrapi/) repo
