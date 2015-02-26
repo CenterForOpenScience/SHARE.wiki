@@ -1,6 +1,6 @@
 Welcome! You have found the technical home of SHARE Notification Service development. Please remember that we are in the very early stages of development, not even out of the prototype phase yet, so much of what is documented here will likely change in significant ways before we go into beta and full production. We would love to hear your ideas, just leave them as [issues here on GitHub](https://github.com/CenterForOpenScience/SHARE/issues).
 
-The current SHARE Notification Service demo is currently under heavy development. Check back here for more information as the public beta approaches!
+The current SHARE Notification Service is currently under heavy development. Check back here for more information as the public beta approaches!
 
 If you'd like to explore some of the data coming out of the SHARE notification service, check out our pre-beta search tool at [http://osf.io/share](http://osf.io/share).
 
