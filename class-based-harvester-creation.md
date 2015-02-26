@@ -18,6 +18,8 @@ To create a class-based harvester, follow these steps:
         + the base url where you will make your OAI requests. Should include everything before the ? in the request url  
         + the property list - a list of everything that does not match items in the main outer schema. 
         + a list of "approved sets" - if your provider has a certain set of items with a particular "setSpec" entry that should make their way into the notification service, list the approved "setSpec" items here. Only those entries that are in the approved setSpec list will be normalized and set to the notification Service. 
+        + timeout - time in seconds to wait between subsequent requests to gather resources.
+        + timezone_granularity - how much time detail to include in the OAI request. Setting timezone_granularity to True will add 'T00:00:00Z' to the date request.
     - The consume and normalize function definitions. These will be very simple, and will consist of your class object and their harvest and normalize functions.  
 
     Here's an example of what your ```__init__.py``` file might look like: 
