@@ -1,4 +1,8 @@
-[Atom](http://www.ietf.org/rfc/rfc4287.txt) and [RSS](http://validator.w3.org/feed/docs/rss2.html) are protocols created for distributing blog posts and other syndicated web content. While not a perfect match for the SHARE Notification Service, they do provide a simple way to explore the notifications flowing from the service. 
+### Note: The previous RSS and ATOM feeds are based on a previous version of the SHARE notification service endpoint and will soon be taken out of production. Please check back here soon for more information on the new ATOM feed for SHARE notifications!
+
+----------
+
+[Atom](http://www.ietf.org/rfc/rfc4287.txt) is a protocol created for distributing blog posts and other syndicated web content. While not a perfect match for the SHARE Notification Service, it does provide a simple way to explore the notifications flowing from the service. 
 
 Using the SHARE RSS feed 
 ====
