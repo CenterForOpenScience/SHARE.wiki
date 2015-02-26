@@ -1,6 +1,11 @@
 ## Experimental SHARE Push API Access  
 
-Right now, we have (very!) experimental Push API access for the SHARE Notification service. 
+
+#### Note: The Experimental SHARE Push API is undergoing heavy development, will soon be unavailable. Check back here for more information as we approach public beta!
+
+------
+
+We are developing experimental Push API access for the SHARE Notification service. 
 
 The Push API accepts documents in the same [metadata schema](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema) as our notification outputs. 
 
