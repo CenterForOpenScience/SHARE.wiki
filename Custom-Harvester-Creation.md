@@ -198,7 +198,7 @@ from consumer import consume, normalize
 
 config.json
 -----
-Along with your harvester, you should also include a json configuration file. For now, this file should include the days you'd like your scraper to run, along with the hour and minute it should run. It should also include the long name of the scraper (the way you'd like it to appear in scrAPI search results), the short name (all one word and in lowercase), the github url where your scraper lives, and the file format for your raw docs. 
+Along with your harvester, you should also include a json configuration file. For now, this file should include the days you'd like your scraper to run, along with the hour and minute it should run. It should also include the long name of the scraper (the way you'd like it to appear in scrAPI search results), the short name (all one word and in lowercase), and the file format for your raw docs. 
 
 This configuration file will live in the [consumer manifests folder](https://github.com/fabianvf/scrapi/tree/develop/scrapi/settings/consumerManifests) within scrapi.
 
@@ -209,7 +209,6 @@ This configuration file will live in the [consumer manifests folder](https://git
     "minute": 59,
     "longName": "CrossRef",
     "shortName": "crossref",
-    "url": "https://github.com/erinspace/CrossRef.git",
     "fileFormat": "xml"
 }
 ```
