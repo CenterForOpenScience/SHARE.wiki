@@ -2,6 +2,8 @@ Welcome! You have found the technical home of SHARE Notification Service develop
 
 The current SHARE Notification Service demo is currently under heavy development. Check back here for more information as the public beta approaches!
 
+If you'd like to explore some of the data coming out of the SHARE notification service, check out our pre-beta search tool at [http://osf.io/share](http://osf.io/share).
+
 Our previous SHARE API endpoint is currently under redevelopment, and will soon no longer be available. 
 
 For more information on current status of development, check out  out the code for harvester normalization - [scrAPI](https://github.com/fabianvf/scrapi)
