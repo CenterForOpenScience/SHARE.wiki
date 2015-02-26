@@ -5,6 +5,8 @@ Many harvesters for the SHARE project are written for providers with an OAI-PMH 
 
 Here's how to create a custom harvester using tools provided within [scrapi](https://github.com/fabianvf/scrapi).  For more information about scrapi, see the [GitHub repo](https://github.com/fabianvf/scrapi). 
 
+To create a harvester, first fork the [scrapi repo](https://github.com/fabianvf/scrapi). You'll add your new harvester in the [consumers folder](https://github.com/fabianvf/scrapi/tree/develop/scrapi/consumers). 
+
 Here's what a typical custom harvester looks like: 
 
 consumer.py
@@ -168,7 +170,6 @@ Your consume function should return a list of RawDocument objects, which consist
 __smaller helper functions__
 Each harvester will have smaller helper functions that grab different parts of the information. These functions include: 
 * get_ids()
-* get_date_created()
 * get_date_updated()
 * get_tags()
 * get_contributors()
@@ -199,6 +200,8 @@ config.json
 -----
 Along with your harvester, you should also include a json configuration file. For now, this file should include the days you'd like your scraper to run, along with the hour and minute it should run. It should also include the long name of the scraper (the way you'd like it to appear in scrAPI search results), the short name (all one word and in lowercase), the github url where your scraper lives, and the file format for your raw docs. 
 
+This configuration file will live in the [consumer manifests folder](https://github.com/fabianvf/scrapi/tree/develop/scrapi/settings/consumerManifests) within scrapi.
+
 ```json
 {
     "days": "mon-sun",
@@ -210,22 +213,3 @@ Along with your harvester, you should also include a json configuration file. Fo
     "fileFormat": "xml"
 }
 ```
-
-requirements.txt
------
-You should also include a requirements.txt file, containing the python libraries needed to run your harvester. It should also include an entry for installing the scrapi tools from the git repo! You can make your requirements.txt file from within a virtual environment for your harvester with `pip freeze > requirements.txt`.  Remove the entry for scrapi, as you'll add that in the next section. 
-
-```txt
-lxml==3.4.0
-requests==2.4.1
-nameparser==0.3.3
-python-dateutil==2.2
-```
-
-dev-requirements.txt
------
-Here, you'll include development requirements for your scraper, including scrapi linting tools. Make sure to change the entry for scrapi to `git+http://github.com/chrisseto/scrapi.git`. 
-
-```txt
-git+http://github.com/chrisseto/scrapi.git
--r requirements.txt
