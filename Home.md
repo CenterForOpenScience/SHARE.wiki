@@ -1,21 +1,14 @@
 Welcome! You have found the technical home of SHARE Notification Service development. Please remember that we are in the very early stages of development, not even out of the prototype phase yet, so much of what is documented here will likely change in significant ways before we go into beta and full production. We would love to hear your ideas, just leave them as [issues here on GitHub](https://github.com/CenterForOpenScience/SHARE/issues).
 
-The current SHARE Notification Service demo is (usually) available at [http://share-dev.osf.io](https://share-dev.osf.io/api/v1/app/6qajn/). It includes:
+The current SHARE Notification Service demo is currently under heavy development. Check back here for more information as the public beta approaches!
 
-- [Presentation on the Basics of the SHARE Notification Service](https://docs.google.com/presentation/d/1VhapT-OnLo8vGqMrI8Aov3oyAD6FlWoRlXjerM3pwb0/edit?usp=sharing)
-- [Demonstration search interface](https://share-dev.osf.io/search/) (just to explore the data, the NS is not really about search)
-- [Consuming Notifications](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-Notifications) with
-    - [The API](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-the-API)
-    - [RSS and Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS)
-    - [PubSubHubbub](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-PubSubHubbub)
-    - [ResourceSync](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-ResourceSync) 
-- [Access to the raw JSON data](https://share-dev.osf.io/api/v1/app/6qajn/)
+Our previous SHARE API endpoint is currently under redevelopment, and will soon no longer be available. 
 
-Remember that this is all running in development mode, so it may go up and down and experience changes in the underlying data without warning.
+For more information on current status of development, check out  out the code for harvester normalization - [scrAPI](https://github.com/fabianvf/scrapi)
 
 Other resources that may be of interest include:
 
-* Code for harvester normalization - [scrAPI](https://github.com/fabianvf/scrapi)
+* [Presentation on the Basics of the SHARE Notification Service](https://docs.google.com/presentation/d/1VhapT-OnLo8vGqMrI8Aov3oyAD6FlWoRlXjerM3pwb0/edit?usp=sharing)
 * [SHARE Notification Service Project Plan](http://www.arl.org/storage/documents/publications/share-notification-system-project-plan.pdf) and [Architectural Overview](http://www.arl.org/storage/documents/publications/SHARE-notification-service-architectural-overview-14apr2014.pdf)
 * [SHARE Notification Service Provider Checklist](https://docs.google.com/document/d/1zf5JMMnVmi5vJpcI6QS0mu9RJXAV5zCdpx1PDF7NMow/edit?usp=sharing)
 * [SHARE Use Cases (DRAFT)](https://docs.google.com/document/d/1gqVDZsD4wpGpBAYNf428YB0XQ6QBlGt32B_2IiQqkiA/edit?usp=sharing)
