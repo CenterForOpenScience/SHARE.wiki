@@ -12,12 +12,12 @@ Harvesters written for the SHARE project will ultimately be run through scrAPI -
     If you'll be doing development and would like to use the scrAPI linter, run:  
     `pip install -r dev-requirements.txt`
 
-3. Run all of the harvesters at once by running
-  `invoke consumers`
-...or run a specific consumer by running 
+3. Run all of the harvesters at once by running    
+  `invoke consumers`    
+...or run a specific consumer by running   
   `invoke consumer [harvester name here]`
 
-If you'd like to run a harvester with a certain number of days back, run
+If you'd like to run a harvester with a certain number of days back, run  
   `invoke consumer [harvester name here] --days=[number of days back]`
 
 See the [list of provider names](https://github.com/CenterForOpenScience/SHARE/wiki/Provider-Names) or see the [names of the current providers](https://github.com/fabianvf/scrapi/tree/develop/scrapi/consumers) in scrapi for examples of harvesters you can invoke.
