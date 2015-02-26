@@ -6,7 +6,7 @@ Harvesters written for the SHARE project will ultimately be run through scrAPI -
 1. Fork [scrAPI](https://github.com/fabianvf/scrapi) on GitHub, clone it to your local machine, and go into that directory.
   - See the [GitHub help page on forking](https://help.github.com/articles/fork-a-repo) for detailed instructions.
   
-2. Using a new [virtual enviornment](http://virtualenv.readthedocs.org/en/latest/virtualenv.html), install the requirements for your harvester using  
+2. Using a new [virtual environment](http://virtualenv.readthedocs.org/en/latest/virtualenv.html), install the requirements for scrapi using  
   `pip install -r requirements.txt`
 
     If you'll be doing development and would like to use the scrAPI linter, run:  
