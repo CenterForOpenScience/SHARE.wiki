@@ -16,7 +16,6 @@ Items collected directly from the source
 * **description** - an abstract or general description of the resource
 * **tags** - a list of tags or keywords identified in the resource itself, normalized to be all lower case
 * **source** - a string identifying where the resource came from
-* **dateCreated** - string indicating when the resource was first created or published, in ISO 8601 format
 * **dateUpdated** - string indicating when the resource was last updated in the home repository, in ISO 8601 format
 
 
