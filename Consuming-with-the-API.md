@@ -1,4 +1,4 @@
-The current SHARE API endpoint is currently under heavy development. Check back here for more updates as we approach the public beta release.
+### Note: The current SHARE API endpoint is currently under heavy development. Check back here for more updates as we approach the public beta release.
 
 Soon, you'll be able to query the json feed using any valid [Lucene query syntax](http://lucene.apache.org/core/2_9_4/queryparsersyntax.html).  You can query by any field in the [metadata schema](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema), by date ranges (using [solr date formats](https://docs.lucidworks.com/display/lweug/Solr+Date+Format)), by keywords, or any combination of the above. 
 
