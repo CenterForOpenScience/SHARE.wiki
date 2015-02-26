@@ -9,7 +9,7 @@
 [Installing a Harvester Outside of ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-installation)
 
 [Consuming Notifications](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-Notifications) with the [json API](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-the-API), 
-[Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS), [RSS](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS), [PubSubHubbub](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-PubSubHubbub), and [ResourceSync](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-ResourceSync)
+[Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS), [RSS](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS)
 
 [Issues](https://github.com/CenterForOpenScience/SHARE/issues) & [Using the Issue Tracker](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-Issue-Tracker)
 
