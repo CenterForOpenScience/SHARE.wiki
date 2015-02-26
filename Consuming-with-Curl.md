@@ -1,6 +1,10 @@
 # Exploring the SHARE NS with curl and underscore
 
-This tutorial explores the [SHARE Notification Service](https://github.com/CenterForOpenScience/SHARE/wiki) (NS) and the data it offers to its consumers.
+### Note: This tutorial is referencing a previous version of the SHARE notification API, and will soon no longer work as expected. Please check back here soon for an updated version!
+
+------
+
+This tutorial explores querying the previous version of the [SHARE Notification Service] API (https://github.com/CenterForOpenScience/SHARE/wiki) (NS) and the data it offers to its consumers.
 
 ## Getting Set Up
 
