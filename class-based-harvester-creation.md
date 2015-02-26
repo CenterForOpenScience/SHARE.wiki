@@ -34,6 +34,8 @@ To create a class-based harvester, follow these steps:
         name='calpoly',
         base_url='http://digitalcommons.calpoly.edu/do/oai/',
         property_list=['type', 'source', 'publisher', 'format', 'date'],
+        timezone_granularity = True,
+        timeout = 5,
         approved_sets=[
             'csusymp2009',
             'acct_fac',
