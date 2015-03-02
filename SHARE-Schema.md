@@ -69,7 +69,6 @@ Example:
         "genetics"
     ],
     "source": "plos", 
-    "dateCreated": "2014-05-30T17:05:48+00:00",
     "dateUpdated": "2014-05-30T17:05:48+00:00",
     "timestamps": {
         "consumeFinished": "2014-08-11T23:59:44.056946",
