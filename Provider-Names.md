@@ -83,7 +83,7 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> Digital Commons@Trinity </td>
     </tr>
     <tr>
-        <td> ucescholership </td>
+        <td> ucescholarship </td>
         <td> California Digital Library eScholarship System </td>
     </tr>
     <tr>
@@ -99,7 +99,7 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> University of Texas Digital Repository </td>
     </tr>
     <tr>
-        <td> uwdspace </td>
+        <td> uwashington </td>
         <td> ResearchWorks at the University of Washington </td>
     </tr>
     <tr>
