@@ -6,6 +6,10 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> ArXiv </td>
     </tr>
     <tr>
+        <td> asu </td>
+        <td> Arizona State University </td>
+    </tr>
+    <tr>
         <td> calpoly </td>
         <td> Digital Commons at Cal Poly </td>
     </tr>
@@ -64,7 +68,11 @@ This is a temporary way to document the list of "short" names that are queriable
     </tr>
     <tr>
         <td> stcloud </td>
-        <td> theRepository at St. Cloud State </td>
+        <td> The Repository at St. Cloud State </td>
+    </tr>
+    <tr>
+        <td> tdar </td>
+        <td> The Digital Archeological Record </td>
     </tr>
     <tr>
         <td> texasstate </td>
