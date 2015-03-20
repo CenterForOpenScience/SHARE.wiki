@@ -11,3 +11,5 @@ Here are some examples of valid queries:
 - [?q=dateUpdated:[2014-10-01 TO 2014-10-10]](https://.osf.io/api/v1/share?q=dateUpdated:[2014-10-01T00:00:00Z TO 2014-10-10T00:00:59Z])
 
 Even more flexibility is available via the elasticsearch query dsl, see more on our page about [consuming the NS with curl](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Curl).
+
+Access the raw elasticsearch results by adding the keyword [raw=True](https://osf.io/api/v1/share/?raw=True)
