@@ -1,4 +1,4 @@
-#### Pre-alpha SHARE Metadata Schema
+#### Beta SHARE Metadata Schema
 
 You can find more information about the SHARE schema on the [SHARE OSF Wiki page on schema](https://osf.io/wur56/wiki/Schema/). 
 
