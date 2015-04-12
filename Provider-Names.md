@@ -10,6 +10,10 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> Arizona State University </td>
     </tr>
     <tr>
+        <td> biomed </td>
+        <td> BioMed Central </td>
+    </tr>
+    <tr>
         <td> calpoly </td>
         <td> Digital Commons at Cal Poly </td>
     </tr>
@@ -39,6 +43,10 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> DataONE: Data Observation Network for Earth </td>
     </tr>
     <tr>
+        <td> europepmc </td>
+        <td> Europe PubMedCentral </td>
+    <tr>
+    <tr>
         <td> figshare </td>
         <td> figshare </td>
     </tr>
@@ -49,6 +57,10 @@ This is a temporary way to document the list of "short" names that are queriable
     <tr>
         <td> opensiuc </td>
         <td> OpenSIUC at the Southern Illinois University Carbondale </td>
+    </tr>
+    <tr>
+        <td> osf </td>
+        <td> Open Science Framework </td>
     </tr>
     <tr>
         <td> plos </td>
