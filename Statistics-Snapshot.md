@@ -1,11 +1,4 @@
-
-## Realtime Analysis: 
-For analysis of documents currently in the SHARE Notification Service, check out Kibana!
-- [Kibana Analysis](http://66.175.211.190:1337/index.html#/dashboard/elasticsearch/Your%20Basic%20Dashboard)
-- [Kibana Overview](http://www.elasticsearch.org/overview/kibana/)
-
-
-## Snapshot of Current Stats for scrAPI projects 
+## Pre-Beta Snapshot of Current Stats for scrAPI projects 
   - As of December 7, 2014
 
 Github Repo: https://github.com/erinspace/scrapi_stats
