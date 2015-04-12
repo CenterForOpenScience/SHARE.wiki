@@ -3,9 +3,9 @@
 Using the SHARE Atom feed 
 ====
 
-The [SHARE Atom feed](https://osf.io/share) can be found at:
+The [SHARE Atom feed](https://osf.io/share/atom) can be found at:
 
-    https://osf.io/share
+    https://osf.io/share/atom
 
 The feed is a layer on top of the existing scrAPI search API developed for SHARE. It takes a query URL parameter, and returns an Atom feed with the results of that query. The query syntax is as follows:
 
