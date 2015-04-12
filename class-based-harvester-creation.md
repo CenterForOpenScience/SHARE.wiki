@@ -9,7 +9,7 @@ This class based harvester will make calls to the specified OAI PMH service usin
 
 You can find the base class definition for the OAI PMH class in the scrapi code, [available here](https://github.com/fabianvf/scrapi/blob/develop/scrapi/base/__init__.py). 
 
-To create a class-based harvester, follow these steps: 
+To create a class-based harvester, follow the detailed instructions on the [SHARE OSF Wiki](https://osf.io/wur56/wiki/Creating%20a%20Harvester/). 
 
 1. Fork the [scrapi](https://github.com/fabianvf/scrapi/) repo, and create your own harvester in a folder with the same name under the [scrapi/harvesters directory](https://github.com/fabianvf/scrapi/tree/develop/scrapi/harvesters).
 
