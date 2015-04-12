@@ -6,7 +6,7 @@
 
 [Creating a Harvester](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-creation) using [OAI PMH classes](https://github.com/CenterForOpenScience/SHARE/wiki/class-based-harvester-creation) or writing a [custom configuration](https://github.com/CenterForOpenScience/SHARE/wiki/Custom-Harvester-Creation)
 
-[Running Harvesters on ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-installation)
+[Running Harvesters with ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-installation)
 
 [Consuming Notifications](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-Notifications) with the [json API](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-the-API), 
 [Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS), [RSS](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS)
