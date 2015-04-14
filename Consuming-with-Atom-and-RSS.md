@@ -21,7 +21,7 @@ To query the Atom feed, you can use any valid [Lucene query syntax](http://lucen
 
 Here are some examples of valid queries: 
 
-- [/atom/?q=open AND science AND source:scitech](https://share-dev.osf.io/api/v1/app/6qajn/rss/?q=open AND science AND source:scitech)
+- [/atom/?q=open AND science AND source:scitech](https://osf.io/share/atom/?q=open AND science AND source:scitech)
 
 - [/atom/?q=tags:frogs](https://osf.io/share/atom/?q=tags:frogs)
 
