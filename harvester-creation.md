@@ -1,5 +1,1 @@
-There are two ways you can create a harvester for the SHARE project. 
-
-If you're creating a harvester for an OAI PMH feed, you should see the section on creating an [OAI PMH harvester](https://github.com/CenterForOpenScience/SHARE/wiki/class-based-harvester-creation) using classes in the scrapi library. 
-
-If you're creating a harvester with a custom data format, see the section on [creating a custom harvester](https://github.com/CenterForOpenScience/SHARE/wiki/Custom-Harvester-Creation).
+For more information, please see the [section on creating a harvester in the OSF SHARE Documentation](https://osf.io/wur56/wiki/Creating%20a%20Harvester/).
