@@ -1,12 +1,10 @@
-Welcome! You have found the technical home of SHARE Notification Service development. Please remember that we are in the very early stages of development, not even out of the prototype phase yet, so much of what is documented here will likely change in significant ways before we go into beta and full production. We would love to hear your ideas, just leave them as [issues here on GitHub](https://github.com/CenterForOpenScience/SHARE/issues).
+Welcome! You have found the github wiki of SHARE Notification Service development.  Most technical and development documentation has moved to the SHARE project on the [Open Science Framework](https://osf.io/wur56/wiki/home/).  You can also see more projects related to SHARE on the [main OSF Project](https://osf.io/t3j94/).
+
+Please remember that we are in the very early stages of beta development, so much of what is documented here will likely change in significant ways before we go into beta and full production. We would love to hear your ideas, just leave them as [issues here on GitHub](https://github.com/CenterForOpenScience/SHARE/issues).
 
 The current SHARE Notification Service is currently under heavy development. Check the [SHARE Documentation on the OSF](https://osf.io/wur56/wiki/home/) for updates as the public beta continues to develop.
 
 If you'd like to explore some of the data coming out of the SHARE notification service, check out our pre-beta search tool at [http://osf.io/share](http://osf.io/share).
-
-Our previous SHARE API endpoint is currently under redevelopment, and will soon no longer be available. 
-
-For more information on current status of development, check out  out the code for harvester normalization - [scrAPI](https://github.com/fabianvf/scrapi)
 
 Other resources that may be of interest include:
 
