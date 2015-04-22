@@ -1,21 +1,18 @@
 [![SHARE Logo](http://i.imgur.com/UDbZ4lx.png)](http://arl.org/share)
 
-[Wiki Home](https://github.com/CenterForOpenScience/SHARE/wiki)
+[Technical Overview](https://osf.io/wur56/wiki/Technical%20Overview/)
 
-[Technical Overview](https://github.com/CenterForOpenScience/SHARE/wiki/Technical-Overview)
+[Creating a Harvester](https://osf.io/wur56/wiki/Creating%20a%20Harvester/)
 
-[Creating a Harvester](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-creation) using [OAI PMH classes](https://github.com/CenterForOpenScience/SHARE/wiki/class-based-harvester-creation) or writing a [custom configuration](https://github.com/CenterForOpenScience/SHARE/wiki/Custom-Harvester-Creation)
+[Running Harvesters with ScrAPI](https://osf.io/wur56/wiki/Running%20the%20Harvesters/)
 
-[Running Harvesters with ScrAPI](https://github.com/CenterForOpenScience/SHARE/wiki/harvester-installation)
-
-[Consuming Notifications](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-Notifications) with the [json API](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-the-API), 
-[Atom](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS), [RSS](https://github.com/CenterForOpenScience/SHARE/wiki/Consuming-with-Atom-and-RSS)
+[Consuming Notifications - Feed Options](https://osf.io/wur56/wiki/Feed%20Options/)
 
 [Issues](https://github.com/CenterForOpenScience/SHARE/issues) & [Using the Issue Tracker](https://github.com/CenterForOpenScience/SHARE/wiki/Using-the-Issue-Tracker)
 
-[Metadata Schema](https://github.com/CenterForOpenScience/SHARE/wiki/SHARE-schema)
+[Metadata Schema](https://osf.io/wur56/wiki/Schema/)
 
-[Glossary](https://github.com/CenterForOpenScience/SHARE/wiki/Glossary)
+[Glossary](https://osf.io/wur56/wiki/Glossary%20of%20Terms/)
 
 [Provider Names](https://github.com/CenterForOpenScience/SHARE/wiki/Provider-Names)
 
