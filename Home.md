@@ -1,13 +1,12 @@
-Welcome! You have found the github wiki of SHARE Notification Service development.  Most technical and development documentation has moved to the [SHARE project on the Open Science Framework](https://osf.io/wur56/wiki/home/).  You can also see more projects related to SHARE on the [main SHARE OSF Project](https://osf.io/t3j94/).
+Welcome! You have found the github wiki of SHARE Notification Service development.  Most technical and development documentation has moved to the [SHARE project on the Open Science Framework](https://osf.io/wur56/wiki/home/).  You can see more [SHARE Documentation on the Open Science Framework SHARE Project](https://osf.io/t3j94/).
 
 Please remember that we are in the very early stages of beta development, so much of what is documented here will likely change in significant ways before we go into beta and full production. We would love to hear your ideas, just leave them as [issues here on GitHub](https://github.com/CenterForOpenScience/SHARE/issues).
-
-The current SHARE Notification Service is currently under heavy development. Check the [SHARE Documentation on the OSF](https://osf.io/wur56/wiki/home/) for updates as the public beta continues to develop.
 
 If you'd like to explore some of the data coming out of the SHARE notification service, check out our pre-beta search tool at [http://osf.io/share](http://osf.io/share).
 
 Other resources that may be of interest include:
 
+* [SHARE Documentation on the Open Science Framework SHARE Project](https://osf.io/t3j94/)
 * [Presentation on the Basics of the SHARE Notification Service](https://docs.google.com/presentation/d/1VhapT-OnLo8vGqMrI8Aov3oyAD6FlWoRlXjerM3pwb0/edit?usp=sharing)
 * [SHARE Notification Service Project Plan](http://www.arl.org/storage/documents/publications/share-notification-system-project-plan.pdf) and [Architectural Overview](http://www.arl.org/storage/documents/publications/SHARE-notification-service-architectural-overview-14apr2014.pdf)
 * [SHARE Notification Service Provider Checklist](https://docs.google.com/document/d/1zf5JMMnVmi5vJpcI6QS0mu9RJXAV5zCdpx1PDF7NMow/edit?usp=sharing)
