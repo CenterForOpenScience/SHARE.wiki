@@ -1,1 +1,1 @@
-For more on consuming Notifications, see the [SHARE Documentation](https://osf.io/wur56/wiki/Feed%20Options/) page on Feed Options.
+For more on consuming Notifications, see the [SHARE Documentation page on Feed Options](https://osf.io/wur56/wiki/Feed%20Options/).
