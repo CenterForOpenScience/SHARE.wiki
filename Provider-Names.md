@@ -79,6 +79,10 @@ This is a temporary way to document the list of "short" names that are queriable
         <td> SciTech Connect </td>
     </tr>
     <tr>
+        <td> shareok </td>
+        <td> SHAREOK (Oklahoma) </td>
+    </tr>
+    <tr>
         <td> stcloud </td>
         <td> The Repository at St. Cloud State </td>
     </tr>
