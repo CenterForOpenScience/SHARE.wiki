@@ -18,7 +18,7 @@
 
 [Statistics Snapshot](https://github.com/CenterForOpenScience/SHARE/wiki/Statistics-Snapshot)
 
-[Experimental Push API](https://github.com/CenterForOpenScience/SHARE/wiki/Push-API)
+[Experimental Push API](http://osf.io/share/docs)
 
 [Use Cases](https://github.com/CenterForOpenScience/SHARE/wiki/Use-Cases)
 
