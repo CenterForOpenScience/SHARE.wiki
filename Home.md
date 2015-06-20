@@ -1,4 +1,6 @@
-Welcome! You have found the github wiki of SHARE Notification Service development.  Most technical and development documentation has moved to the [SHARE project on the Open Science Framework](https://osf.io/wur56/wiki/home/).  You can see more [SHARE Documentation on the Open Science Framework SHARE Project](https://osf.io/t3j94/).
+Welcome! You have found the github wiki of SHARE Notification Service development.  
+
+** NOTE** Most technical and development documentation has moved to the [SHARE project on the Open Science Framework](https://osf.io/wur56/wiki/home/).  You can see more [SHARE Documentation on the Open Science Framework SHARE Project](https://osf.io/t3j94/).
 
 Please remember that we are in the very early stages of beta development, so much of what is documented here will likely change in significant ways before we go into beta and full production. We would love to hear your ideas, just leave them as [issues here on GitHub](https://github.com/CenterForOpenScience/SHARE/issues).
 
